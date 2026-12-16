@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T03:38:40",
+  "generated_at": "2026-12-16T18:47:41",
   "offres": [
     {
       "titre": "Analyste Financier",
@@ -1335,6 +1335,127 @@
       "url": "https://demo.local/offre/5719"
     },
     {
+      "titre": "Staff Engineer AI Native Commerce",
+      "entreprise": "Reign",
+      "lieu": "U.S.",
+      "categorie": "Autre",
+      "competences": [],
+      "salaire_min": null,
+      "salaire_max": null,
+      "salaire_ref": null,
+      "anomalie": false,
+      "date_publication": "2026-12-15",
+      "source": "remoteok",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-engineer-ai-native-commerce-reign-1139015"
+    },
+    {
+      "titre": "Talent Development Internship (Master's or PHD)",
+      "entreprise": "J.S. Held LLC",
+      "lieu": "US Only",
+      "categorie": "Autre",
+      "competences": [
+        "Excel"
+      ],
+      "salaire_min": null,
+      "salaire_max": null,
+      "salaire_ref": null,
+      "anomalie": false,
+      "date_publication": "2026-12-15",
+      "source": "remoteok",
+      "url": "https://remoteOK.com/remote-jobs/remote-talent-development-internship-masters-or-phd-j-s-held-llc-1139009"
+    },
+    {
+      "titre": "Senior SDE - Customer Engineering | Automation Testing - Selenium | Pre-sales & Post-sales |",
+      "entreprise": "BrowserStack",
+      "lieu": "Asia",
+      "categorie": "Autre",
+      "competences": [
+        "Python",
+        "Java",
+        "JavaScript",
+        "Git"
+      ],
+      "salaire_min": null,
+      "salaire_max": null,
+      "salaire_ref": null,
+      "anomalie": false,
+      "date_publication": "2026-12-15",
+      "source": "remoteok",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-sde-customer-engineering-automation-testing-selenium-pre-sales-post-sales-browserstack-1139002"
+    },
+    {
+      "titre": "Senior Reliability Engineer, DGX Cloud",
+      "entreprise": "NVIDIA",
+      "lieu": "US Only",
+      "categorie": "Data Science",
+      "competences": [
+        "Python",
+        "Go"
+      ],
+      "salaire_min": null,
+      "salaire_max": null,
+      "salaire_ref": null,
+      "anomalie": false,
+      "date_publication": "2026-12-15",
+      "source": "remoteok",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-reliability-engineer-dgx-cloud-nvidia-1138991"
+    },
+    {
+      "titre": "Senior Forward Deployed Engineer, Post-Training",
+      "entreprise": "NVIDIA",
+      "lieu": "UK Only",
+      "categorie": "Data Science",
+      "competences": [
+        "Python",
+        "Kubernetes",
+        "PyTorch",
+        "Linux",
+        "Machine Learning",
+        "Deep Learning"
+      ],
+      "salaire_min": null,
+      "salaire_max": null,
+      "salaire_ref": null,
+      "anomalie": false,
+      "date_publication": "2026-12-15",
+      "source": "remoteok",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-forward-deployed-engineer-post-training-nvidia-1138990"
+    },
+    {
+      "titre": "Lead Engineer - Customer Engineering | Automation Testing - Selenium | Pre-sales & Post-sales",
+      "entreprise": "BrowserStack",
+      "lieu": "Asia",
+      "categorie": "Autre",
+      "competences": [
+        "Python",
+        "Java",
+        "JavaScript",
+        "Azure",
+        "Git"
+      ],
+      "salaire_min": null,
+      "salaire_max": null,
+      "salaire_ref": null,
+      "anomalie": false,
+      "date_publication": "2026-12-15",
+      "source": "remoteok",
+      "url": "https://remoteOK.com/remote-jobs/remote-lead-engineer-customer-engineering-automation-testing-selenium-pre-sales-post-sales-browserstack-1138989"
+    },
+    {
+      "titre": "Leadership Development & Culture Lead",
+      "entreprise": "NielsenIQ",
+      "lieu": "US Only",
+      "categorie": "Autre",
+      "competences": [],
+      "salaire_min": null,
+      "salaire_max": null,
+      "salaire_ref": null,
+      "anomalie": false,
+      "date_publication": "2026-12-15",
+      "source": "remoteok",
+      "url": "https://remoteOK.com/remote-jobs/remote-leadership-development-culture-lead-nielseniq-1138984"
+    },
+    {
       "titre": "Engineering - Internal AI Transformation",
       "entreprise": "ElevenLabs",
       "lieu": "UK Only",
@@ -1438,23 +1559,6 @@
       "date_publication": "2026-12-14",
       "source": "remoteok",
       "url": "https://remoteOK.com/remote-jobs/remote-director-of-marketing-clinical-data-veeva-systems-1138961"
-    },
-    {
-      "titre": "Full-Stack Engineer (Frontend Leaning) - ElevenAI",
-      "entreprise": "ElevenLabs",
-      "lieu": "UK Only",
-      "categorie": "Developpement Logiciel",
-      "competences": [
-        "JavaScript",
-        "TypeScript"
-      ],
-      "salaire_min": null,
-      "salaire_max": null,
-      "salaire_ref": null,
-      "anomalie": false,
-      "date_publication": "2026-12-14",
-      "source": "remoteok",
-      "url": "https://remoteOK.com/remote-jobs/remote-full-stack-engineer-frontend-leaning-elevenai-elevenlabs-1138958"
     },
     {
       "titre": "Business Development - Alliances",
@@ -1788,24 +1892,6 @@
       "url": "https://remoteOK.com/remote-jobs/remote-senior-design-engineer-coder-technologies-inc-1138851"
     },
     {
-      "titre": "Senior Security AI Solutions Engineer",
-      "entreprise": "The Nielsen Company",
-      "lieu": "US Only",
-      "categorie": "Autre",
-      "competences": [
-        "Python",
-        "SQL",
-        "AWS"
-      ],
-      "salaire_min": 95150.0,
-      "salaire_max": 158510.0,
-      "salaire_ref": 126830.0,
-      "anomalie": false,
-      "date_publication": "2026-12-10",
-      "source": "remoteok",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-security-ai-solutions-engineer-the-nielsen-company-1138844"
-    },
-    {
       "titre": "Staff Software Engineer - Data Platform & Entity Resolution",
       "entreprise": "6sense",
       "lieu": "US Only",
@@ -1845,338 +1931,59 @@
       "url": "https://remoteOK.com/remote-jobs/remote-enterprise-sales-engineer-rubrik-job-board-1138838"
     },
     {
-      "titre": "Enterprise Architect - Cloud Solutions",
-      "entreprise": "Coalfire",
-      "lieu": "US Only",
+      "titre": "DevOps Engineer (m/w/d)",
+      "entreprise": "Alphapet Ventures GmbH",
+      "lieu": "Munich",
       "categorie": "DevOps / Cloud",
       "competences": [
-        "Go",
-        "AWS",
-        "Azure",
-        "GCP"
-      ],
-      "salaire_min": 145000.0,
-      "salaire_max": 242000.0,
-      "salaire_ref": 193500.0,
-      "anomalie": true,
-      "date_publication": "2026-12-10",
-      "source": "remoteok",
-      "url": "https://remoteOK.com/remote-jobs/remote-enterprise-architect-cloud-solutions-coalfire-1138834"
-    },
-    {
-      "titre": "Technical Support Engineer Contract",
-      "entreprise": "CertifyOS",
-      "lieu": "Bengaluru",
-      "categorie": "Autre",
-      "competences": [
         "Python",
-        "SQL",
-        "API"
-      ],
-      "salaire_min": null,
-      "salaire_max": null,
-      "salaire_ref": null,
-      "anomalie": false,
-      "date_publication": "2026-12-10",
-      "source": "remoteok",
-      "url": "https://remoteOK.com/remote-jobs/remote-technical-support-engineer-contract-certifyos-1138829"
-    },
-    {
-      "titre": "Forward Deployed Product Manager New Verticals",
-      "entreprise": "Midstream Health",
-      "lieu": "Remote",
-      "categorie": "Autre",
-      "competences": [],
-      "salaire_min": null,
-      "salaire_max": null,
-      "salaire_ref": null,
-      "anomalie": false,
-      "date_publication": "2026-12-10",
-      "source": "remoteok",
-      "url": "https://remoteOK.com/remote-jobs/remote-forward-deployed-product-manager-new-verticals-midstream-health-1138826"
-    },
-    {
-      "titre": "Product Solutions Engineer",
-      "entreprise": "Oscilar",
-      "lieu": "Latin America",
-      "categorie": "Autre",
-      "competences": [
-        "Python",
-        "SQL",
-        "Go"
-      ],
-      "salaire_min": 481300.0,
-      "salaire_max": 574300.0,
-      "salaire_ref": 527800.0,
-      "anomalie": true,
-      "date_publication": "2026-12-09",
-      "source": "remoteok",
-      "url": "https://remoteOK.com/remote-jobs/remote-product-solutions-engineer-oscilar-1138825"
-    },
-    {
-      "titre": "Business Development Representative (Remote, United States EST/CST)",
-      "entreprise": "M-Files",
-      "lieu": "US Only",
-      "categorie": "Autre",
-      "competences": [],
-      "salaire_min": null,
-      "salaire_max": null,
-      "salaire_ref": null,
-      "anomalie": false,
-      "date_publication": "2026-12-09",
-      "source": "remoteok",
-      "url": "https://remoteOK.com/remote-jobs/remote-business-development-representative-remote-united-states-est-cst-m-files-1138824"
-    },
-    {
-      "titre": "Senior Platform Engineer, Postgres Branching",
-      "entreprise": "ClickHouse",
-      "lieu": "US Only",
-      "categorie": "DevOps / Cloud",
-      "competences": [
-        "Go",
-        "Kubernetes",
-        "AWS",
-        "Azure",
-        "GCP",
-        "Linux",
-        "PostgreSQL"
-      ],
-      "salaire_min": 170000.0,
-      "salaire_max": 250000.0,
-      "salaire_ref": 210000.0,
-      "anomalie": true,
-      "date_publication": "2026-12-09",
-      "source": "remoteok",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-platform-engineer-postgres-branching-clickhouse-1138822"
-    },
-    {
-      "titre": "Senior Detection Engineer",
-      "entreprise": "Graylog",
-      "lieu": "US Only",
-      "categorie": "Autre",
-      "competences": [
-        "Python",
-        "Go",
-        "Git"
-      ],
-      "salaire_min": null,
-      "salaire_max": null,
-      "salaire_ref": null,
-      "anomalie": false,
-      "date_publication": "2026-12-09",
-      "source": "remoteok",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-detection-engineer-graylog-1138820"
-    },
-    {
-      "titre": "Senior Product Engineer",
-      "entreprise": "Shortcut",
-      "lieu": "US Only",
-      "categorie": "Autre",
-      "competences": [
-        "JavaScript",
-        "TypeScript",
-        "AWS"
-      ],
-      "salaire_min": 150000.0,
-      "salaire_max": 195000.0,
-      "salaire_ref": 172500.0,
-      "anomalie": false,
-      "date_publication": "2026-12-09",
-      "source": "remoteok",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-product-engineer-shortcut-1138819"
-    },
-    {
-      "titre": "Field Marketing Associate",
-      "entreprise": "Skydio",
-      "lieu": "Remote",
-      "categorie": "Data Science",
-      "competences": [
-        "Go"
-      ],
-      "salaire_min": null,
-      "salaire_max": null,
-      "salaire_ref": null,
-      "anomalie": false,
-      "date_publication": "2026-12-09",
-      "source": "remoteok",
-      "url": "https://remoteOK.com/remote-jobs/remote-field-marketing-associate-skydio-1138817"
-    },
-    {
-      "titre": "Burmese speaking Interpreter",
-      "entreprise": "Expansion International",
-      "lieu": "Remote",
-      "categorie": "Autre",
-      "competences": [
-        "Go"
-      ],
-      "salaire_min": null,
-      "salaire_max": null,
-      "salaire_ref": null,
-      "anomalie": false,
-      "date_publication": "2026-12-09",
-      "source": "remoteok",
-      "url": "https://remoteOK.com/remote-jobs/remote-burmese-speaking-interpreter-expansion-international-1138816"
-    },
-    {
-      "titre": "AI Research Engineer (Multi-Modal Agents)",
-      "entreprise": "Tether Operations Limited",
-      "lieu": "UK Only",
-      "categorie": "Data Science",
-      "competences": [
-        "Python",
-        "PyTorch",
-        "Machine Learning"
-      ],
-      "salaire_min": null,
-      "salaire_max": null,
-      "salaire_ref": null,
-      "anomalie": false,
-      "date_publication": "2026-12-09",
-      "source": "remoteok",
-      "url": "https://remoteOK.com/remote-jobs/remote-ai-research-engineer-multi-modal-agents-tether-operations-limited-1138810"
-    },
-    {
-      "titre": "ðï¸Affiliate Manager Sales Manager Job Code 179582160868857",
-      "entreprise": "Coconut",
-      "lieu": "Remote",
-      "categorie": "Data Science",
-      "competences": [
-        "Excel",
-        "API"
-      ],
-      "salaire_min": null,
-      "salaire_max": null,
-      "salaire_ref": null,
-      "anomalie": false,
-      "date_publication": "2026-12-09",
-      "source": "remoteok",
-      "url": "https://remoteOK.com/remote-jobs/remote-affiliate-manager-sales-manager-job-code-179582160868857-coconut-1138807"
-    },
-    {
-      "titre": "Senior Software Engineer, C++ | NMS",
-      "entreprise": "Ninjaone",
-      "lieu": "Berlin",
-      "categorie": "Developpement Logiciel",
-      "competences": [
-        "Linux"
-      ],
-      "salaire_min": null,
-      "salaire_max": null,
-      "salaire_ref": null,
-      "anomalie": false,
-      "date_publication": "2026-12-16",
-      "source": "arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/ninjaone/senior-software-engineer-c-nms-berlin-49502"
-    },
-    {
-      "titre": "Enterprise Solutions Engineer, Channel - French",
-      "entreprise": "Ninjaone",
-      "lieu": "Non precise",
-      "categorie": "Autre",
-      "competences": [
-        "Linux"
-      ],
-      "salaire_min": null,
-      "salaire_max": null,
-      "salaire_ref": null,
-      "anomalie": false,
-      "date_publication": "2026-12-16",
-      "source": "arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/ninjaone/enterprise-solutions-engineer-channel-french-111650"
-    },
-    {
-      "titre": "Cloud & Security Engineer (m/w/d)",
-      "entreprise": "AJAT GmbH",
-      "lieu": "Cologne",
-      "categorie": "DevOps / Cloud",
-      "competences": [
-        "AWS",
-        "Azure"
-      ],
-      "salaire_min": null,
-      "salaire_max": null,
-      "salaire_ref": null,
-      "anomalie": false,
-      "date_publication": "2026-12-15",
-      "source": "arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/ajat-gmbh/cloud-security-engineer-cologne-309307"
-    },
-    {
-      "titre": "AI Specialist (m/w/d) – KI-Agenten & Automatisierung",
-      "entreprise": "The Good Caf GmbH",
-      "lieu": "Erfurt",
-      "categorie": "Data Science",
-      "competences": [
-        "Python",
-        "JavaScript",
         "Docker",
+        "AWS",
         "Linux"
       ],
       "salaire_min": null,
       "salaire_max": null,
       "salaire_ref": null,
       "anomalie": false,
-      "date_publication": "2026-12-15",
+      "date_publication": "2026-12-16",
       "source": "arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/the-good-caf-gmbh/ai-specialist-ki-agenten-automatisierung-erfurt-461020"
+      "url": "https://www.arbeitnow.com/jobs/companies/alphapet-ventures-gmbh/devops-engineer-munich-345668"
     },
     {
-      "titre": "Technischer Planer HLS (m/w/d)",
-      "entreprise": "Kischkel Personal",
-      "lieu": "Düsseldorf",
+      "titre": "Werkstudent:in KI-Entwicklung und Automatisierung",
+      "entreprise": "Sinus - Büro für Kommunikation GmbH",
+      "lieu": "Cologne",
       "categorie": "Autre",
       "competences": [],
       "salaire_min": null,
       "salaire_max": null,
       "salaire_ref": null,
       "anomalie": false,
-      "date_publication": "2026-12-15",
+      "date_publication": "2026-12-16",
       "source": "arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/kischkel-personal/technischer-planer-hls-dusseldorf-326033"
+      "url": "https://www.arbeitnow.com/jobs/companies/sinus-buro-fur-kommunikation-gmbh/werkstudentin-ki-entwicklung-und-automatisierung-cologne-455963"
     },
     {
-      "titre": "Senior Software Engineer, GraphQL - API Platform",
-      "entreprise": "Getyourguide",
+      "titre": "(ISTQB Advanced Level) Softwaretester / QA Engineer / Test Analyst • Web-Fokus *",
+      "entreprise": "Ilias Vassiliou & Team / headhunter.digital / Recruiting für Digital, Sales, IT, KI, Automation",
       "lieu": "Berlin",
       "categorie": "Developpement Logiciel",
       "competences": [
-        "Java",
-        "Go",
         "API"
       ],
       "salaire_min": null,
       "salaire_max": null,
       "salaire_ref": null,
       "anomalie": false,
-      "date_publication": "2026-12-15",
+      "date_publication": "2026-12-16",
       "source": "arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/getyourguide/senior-software-engineer-graphql-api-platform-berlin-348083"
+      "url": "https://www.arbeitnow.com/jobs/companies/ilias-vassiliou-team-headhunterdigital-recruiting-fur-digital-sales-it-ki-automation/istqb-advanced-level-softwaretester-qa-engineer-test-analyst-web-fokus-berlin-257374"
     },
     {
-      "titre": "Data Science Manager, Activity Ranking",
-      "entreprise": "Getyourguide",
-      "lieu": "Berlin",
-      "categorie": "Data Science",
-      "competences": [
-        "Python",
-        "Airflow",
-        "Spark",
-        "Machine Learning",
-        "Deep Learning"
-      ],
-      "salaire_min": null,
-      "salaire_max": null,
-      "salaire_ref": null,
-      "anomalie": false,
-      "date_publication": "2026-12-15",
-      "source": "arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/getyourguide/data-science-manager-activity-ranking-berlin-46154"
-    },
-    {
-      "titre": "Quantum Sensing Engineer (NV Centers) (f/m/d)",
-      "entreprise": "Quantumdiamonds",
-      "lieu": "Munich HQ",
-      "categorie": "Autre",
+      "titre": "Working Student – Flight Software Engineering (PX4 / Autopilot) (All Genders)",
+      "entreprise": "Skdse",
+      "lieu": "Non precise",
+      "categorie": "Developpement Logiciel",
       "competences": [
         "Python",
         "R"
@@ -2185,36 +1992,18 @@
       "salaire_max": null,
       "salaire_ref": null,
       "anomalie": false,
-      "date_publication": "2026-12-15",
+      "date_publication": "2026-12-16",
       "source": "arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/quantumdiamonds/quantum-sensing-engineer-nv-centers-munich-102782"
+      "url": "https://www.arbeitnow.com/jobs/companies/skdse/working-student-flight-software-engineering-px4-autopilot-all-genders-88403"
     },
     {
-      "titre": "Data Science Intern (f/m/d)",
-      "entreprise": "Quantumdiamonds",
-      "lieu": "Munich HQ",
-      "categorie": "Data Science",
+      "titre": "Senior Cloud Engineer (All genders)",
+      "entreprise": "Skdse",
+      "lieu": "Munich, Bavaria",
+      "categorie": "DevOps / Cloud",
       "competences": [
-        "Python",
-        "Machine Learning"
-      ],
-      "salaire_min": null,
-      "salaire_max": null,
-      "salaire_ref": null,
-      "anomalie": false,
-      "date_publication": "2026-12-15",
-      "source": "arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/quantumdiamonds/data-science-intern-munich-350261"
-    },
-    {
-      "titre": "Solution Architect (m/w/d) – Databricks Data + AI Platform",
-      "entreprise": "cbs Corporate Business Solutions GmbH",
-      "lieu": "Heidelberg, Baden-Württemberg, Deutschland",
-      "categorie": "Autre",
-      "competences": [
-        "Python",
-        "SQL",
-        "Spark",
+        "R",
+        "Kubernetes",
         "AWS",
         "Azure",
         "GCP"
@@ -2223,49 +2012,288 @@
       "salaire_max": null,
       "salaire_ref": null,
       "anomalie": false,
-      "date_publication": "2026-12-15",
+      "date_publication": "2026-12-16",
       "source": "arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/solution-architect-databricks-data-ai-platform-heidelberg-288817"
+      "url": "https://www.arbeitnow.com/jobs/companies/skdse/senior-cloud-engineer-all-genders-munich-bavaria-11908"
     },
     {
-      "titre": "Medical Data Analyst (m/w/d) – medizinische Interpretation von Real-World-Daten",
-      "entreprise": "DocCheck AG",
-      "lieu": "Köln, Nordrhein-Westfalen, Deutschland",
+      "titre": "Flight Test Engineer (All genders)",
+      "entreprise": "Skdse",
+      "lieu": "Berlin",
+      "categorie": "Autre",
+      "competences": [
+        "R"
+      ],
+      "salaire_min": null,
+      "salaire_max": null,
+      "salaire_ref": null,
+      "anomalie": false,
+      "date_publication": "2026-12-16",
+      "source": "arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/skdse/flight-test-engineer-all-genders-berlin-343163"
+    },
+    {
+      "titre": "DevOps Engineer (All genders)",
+      "entreprise": "Skdse",
+      "lieu": "Berlin",
+      "categorie": "DevOps / Cloud",
+      "competences": [
+        "R",
+        "Docker",
+        "GCP",
+        "Git",
+        "Linux"
+      ],
+      "salaire_min": null,
+      "salaire_max": null,
+      "salaire_ref": null,
+      "anomalie": false,
+      "date_publication": "2026-12-16",
+      "source": "arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/skdse/devops-engineer-all-genders-berlin-496169"
+    },
+    {
+      "titre": "Data Engineer (All Genders)",
+      "entreprise": "Skdse",
+      "lieu": "Munich, Bavaria",
+      "categorie": "Data Science",
+      "competences": [
+        "Python",
+        "R",
+        "Go",
+        "Docker",
+        "Kubernetes",
+        "AWS",
+        "Azure",
+        "GCP",
+        "Machine Learning"
+      ],
+      "salaire_min": null,
+      "salaire_max": null,
+      "salaire_ref": null,
+      "anomalie": false,
+      "date_publication": "2026-12-16",
+      "source": "arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/skdse/data-engineer-all-genders-munich-bavaria-433598"
+    },
+    {
+      "titre": "Senior Propulsion Design Engineer - Thrust Chamber Assembly",
+      "entreprise": "isaraerospace",
+      "lieu": "Parsdorf, Bavaria",
+      "categorie": "Autre",
+      "competences": [
+        "Python"
+      ],
+      "salaire_min": null,
+      "salaire_max": null,
+      "salaire_ref": null,
+      "anomalie": false,
+      "date_publication": "2026-12-16",
+      "source": "arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/isaraerospace/senior-propulsion-design-engineer-thrust-chamber-assembly-parsdorf-bavaria-487143"
+    },
+    {
+      "titre": "Data Analyst (m/f/d)",
+      "entreprise": "isaraerospace",
+      "lieu": "Parsdorf, Bavaria",
       "categorie": "Business Intelligence",
       "competences": [
         "Python",
-        "SQL"
+        "SQL",
+        "Power BI",
+        "Tableau"
       ],
       "salaire_min": null,
       "salaire_max": null,
       "salaire_ref": null,
       "anomalie": false,
-      "date_publication": "2026-12-15",
+      "date_publication": "2026-12-16",
       "source": "arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/doccheck-ag/medical-data-analyst-medizinische-interpretation-von-real-world-daten-koln-57122"
+      "url": "https://www.arbeitnow.com/jobs/companies/isaraerospace/data-analyst-parsdorf-bavaria-192955"
     },
     {
-      "titre": "(Senior) Data Engineer (w/m/d) - deutschlandweit remote oder hybrid in Berlin",
-      "entreprise": "Arsipa GmbH",
-      "lieu": "Homeoffice",
-      "categorie": "Data Engineering",
+      "titre": "Venture Engineering Intern (f/m/x)",
+      "entreprise": "Enpal",
+      "lieu": "Berlin",
+      "categorie": "Autre",
       "competences": [
-        "Python",
-        "SQL",
-        "Airflow",
-        "Kafka",
-        "AWS",
-        "Azure",
+        "JavaScript",
+        "TypeScript",
         "Git",
-        "ETL"
+        "PostgreSQL",
+        "API"
       ],
       "salaire_min": null,
       "salaire_max": null,
       "salaire_ref": null,
       "anomalie": false,
-      "date_publication": "2026-12-15",
+      "date_publication": "2026-12-16",
       "source": "arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/arsipa-gmbh/senior-data-engineer-deutschlandweit-remote-oder-hybrid-in-berlin-102460"
+      "url": "https://www.arbeitnow.com/jobs/companies/enpal/venture-engineering-intern-berlin-51389"
+    },
+    {
+      "titre": "Low Code Engineering Intern (f/m/x)",
+      "entreprise": "Enpal",
+      "lieu": "Berlin",
+      "categorie": "Autre",
+      "competences": [
+        "SQL",
+        "JavaScript"
+      ],
+      "salaire_min": null,
+      "salaire_max": null,
+      "salaire_ref": null,
+      "anomalie": false,
+      "date_publication": "2026-12-16",
+      "source": "arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/enpal/low-code-engineering-intern-berlin-454281"
+    },
+    {
+      "titre": "Senior Security Engineer (f/x/d)",
+      "entreprise": "Enpal",
+      "lieu": "Berlin",
+      "categorie": "DevOps / Cloud",
+      "competences": [
+        "Python",
+        "Go",
+        "Kubernetes",
+        "AWS",
+        "Azure",
+        "GCP"
+      ],
+      "salaire_min": null,
+      "salaire_max": null,
+      "salaire_ref": null,
+      "anomalie": false,
+      "date_publication": "2026-12-16",
+      "source": "arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/enpal/senior-security-engineer-berlin-229030"
+    },
+    {
+      "titre": "Senior Go / Kubernetes Platform Engineer (m/f/d) – Freelance, Remote",
+      "entreprise": "Sidekick Network GmbH & Co. KG",
+      "lieu": "Bonn",
+      "categorie": "DevOps / Cloud",
+      "competences": [
+        "Go",
+        "Kubernetes",
+        "API"
+      ],
+      "salaire_min": null,
+      "salaire_max": null,
+      "salaire_ref": null,
+      "anomalie": false,
+      "date_publication": "2026-12-16",
+      "source": "arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/sidekick-network-gmbh-co-kg/senior-go-kubernetes-platform-engineer-freelance-remote-bonn-308349"
+    },
+    {
+      "titre": "SAP/ ABAP Developer (w/m/d)",
+      "entreprise": "Cross ALM",
+      "lieu": "Berlin",
+      "categorie": "Developpement Logiciel",
+      "competences": [
+        "Git"
+      ],
+      "salaire_min": null,
+      "salaire_max": null,
+      "salaire_ref": null,
+      "anomalie": false,
+      "date_publication": "2026-12-16",
+      "source": "arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/cross-alm/sap-abap-developer-berlin-5726"
+    },
+    {
+      "titre": "Forward Deployed Robotics Engineer – Hardware, Software & Customer Installations (m/f/d)",
+      "entreprise": "Batch Robotics GmbH",
+      "lieu": "Munich",
+      "categorie": "Developpement Logiciel",
+      "competences": [
+        "Go"
+      ],
+      "salaire_min": null,
+      "salaire_max": null,
+      "salaire_ref": null,
+      "anomalie": false,
+      "date_publication": "2026-12-16",
+      "source": "arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/batch-robotics-gmbh/forward-deployed-robotics-engineer-hardware-software-customer-installations-munich-467774"
+    },
+    {
+      "titre": "Geschäftsführer (m/w/d) – Ingenieurbüro",
+      "entreprise": "Schaffmann Consultants Executive Search",
+      "lieu": "Offenburg",
+      "categorie": "Autre",
+      "competences": [],
+      "salaire_min": null,
+      "salaire_max": null,
+      "salaire_ref": null,
+      "anomalie": false,
+      "date_publication": "2026-12-16",
+      "source": "arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/schaffmann-consultants-executive-search/geschaftsfuhrer-ingenieurburo-offenburg-285776"
+    },
+    {
+      "titre": "Commercial Co-Founder (f/m/d), equity, part-time possible at first",
+      "entreprise": "Millibar Technologies",
+      "lieu": "Berlin",
+      "categorie": "Data Science",
+      "competences": [
+        "Go"
+      ],
+      "salaire_min": null,
+      "salaire_max": null,
+      "salaire_ref": null,
+      "anomalie": false,
+      "date_publication": "2026-12-16",
+      "source": "arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/millibar-technologies/commercial-co-founder-equity-part-time-possible-at-first-berlin-351759"
+    },
+    {
+      "titre": "Senior Cloud Infrastructure Engineer (m/f/d)",
+      "entreprise": "Flix",
+      "lieu": "Berlin, Germany",
+      "categorie": "DevOps / Cloud",
+      "competences": [
+        "Spark",
+        "AWS",
+        "Linux"
+      ],
+      "salaire_min": null,
+      "salaire_max": null,
+      "salaire_ref": null,
+      "anomalie": false,
+      "date_publication": "2026-12-16",
+      "source": "arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/flix/senior-cloud-infrastructure-engineer-berlin-18974"
+    },
+    {
+      "titre": "⚡Senior Account Executive (m|w|d)⚡SaaS + Embedded Software",
+      "entreprise": "ANGEHEUERT GmbH",
+      "lieu": "Bonn",
+      "categorie": "Developpement Logiciel",
+      "competences": [],
+      "salaire_min": null,
+      "salaire_max": null,
+      "salaire_ref": null,
+      "anomalie": false,
+      "date_publication": "2026-12-16",
+      "source": "arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/senior-account-executive-mwdsaas-embedded-software-bonn-278222"
+    },
+    {
+      "titre": "⚡Senior Account Executive (m|w|d)⚡SaaS + Embedded Software ⚡",
+      "entreprise": "ANGEHEUERT GmbH",
+      "lieu": "Hannover",
+      "categorie": "Developpement Logiciel",
+      "competences": [],
+      "salaire_min": null,
+      "salaire_max": null,
+      "salaire_ref": null,
+      "anomalie": false,
+      "date_publication": "2026-12-16",
+      "source": "arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/senior-account-executive-mwdsaas-embedded-software-hannover-106091"
     },
     {
       "titre": "DevOps Engineer (m/f/d)",
@@ -2282,232 +2310,133 @@
       "salaire_max": null,
       "salaire_ref": null,
       "anomalie": false,
-      "date_publication": "2026-12-15",
+      "date_publication": "2026-12-16",
       "source": "arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/alphapet-ventures-gmbh/devops-engineer-munich-448766"
+      "url": "https://www.arbeitnow.com/jobs/companies/alphapet-ventures-gmbh/devops-engineer-munich-354506"
     },
     {
-      "titre": "DevOps Engineer (m/w/d)",
-      "entreprise": "Alphapet Ventures GmbH",
-      "lieu": "Munich",
-      "categorie": "DevOps / Cloud",
-      "competences": [
-        "Python",
-        "Docker",
-        "AWS",
-        "Linux"
-      ],
-      "salaire_min": null,
-      "salaire_max": null,
-      "salaire_ref": null,
-      "anomalie": false,
-      "date_publication": "2026-12-15",
-      "source": "arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/alphapet-ventures-gmbh/devops-engineer-munich-252446"
-    },
-    {
-      "titre": "Praktikum Business Development (m/w/d)",
-      "entreprise": "WTE Charkos GmbH",
-      "lieu": "Hamburg",
+      "titre": "Praktikum Mediengestaltung (digital/print/web, AV) oder Projektmanagement (m/w/d)",
+      "entreprise": "Akademie der Kulturen NRW",
+      "lieu": "Bochum",
       "categorie": "Autre",
       "competences": [],
       "salaire_min": null,
       "salaire_max": null,
       "salaire_ref": null,
       "anomalie": false,
-      "date_publication": "2026-12-15",
+      "date_publication": "2026-12-16",
       "source": "arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/wte-charkos-gmbh/praktikum-business-development-hamburg-37138"
+      "url": "https://www.arbeitnow.com/jobs/companies/akademie-der-kulturen-nrw/praktikum-mediengestaltung-digital-print-web-av-oder-projektmanagement-bochum-198139"
     },
     {
-      "titre": "Senior UICC/eUICC/eSIM Engineer",
-      "entreprise": "emnify",
-      "lieu": "Berlin, DACH remote, Poland Remote",
+      "titre": "Conversational AI Manager – Voiceagent & Phone (m/w/d)",
+      "entreprise": "assona GmbH",
+      "lieu": "Berlin",
       "categorie": "Autre",
       "competences": [
-        "Go"
-      ],
-      "salaire_min": null,
-      "salaire_max": null,
-      "salaire_ref": null,
-      "anomalie": false,
-      "date_publication": "2026-12-15",
-      "source": "arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/emnify/remote-senior-uicc-euicc-esim-engineer-344013"
-    },
-    {
-      "titre": "Principal Platform Engineer",
-      "entreprise": "Parloa",
-      "lieu": "Berlin",
-      "categorie": "DevOps / Cloud",
-      "competences": [
-        "Go",
-        "Kubernetes",
-        "Azure"
-      ],
-      "salaire_min": null,
-      "salaire_max": null,
-      "salaire_ref": null,
-      "anomalie": false,
-      "date_publication": "2026-12-15",
-      "source": "arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/parloa/principal-platform-engineer-berlin-350726"
-    },
-    {
-      "titre": "Cloud Security Engineer",
-      "entreprise": "Ygo",
-      "lieu": "Potsdam, Brandenburg",
-      "categorie": "DevOps / Cloud",
-      "competences": [
-        "Go",
-        "PostgreSQL",
+        "Excel",
         "API"
       ],
       "salaire_min": null,
       "salaire_max": null,
       "salaire_ref": null,
       "anomalie": false,
-      "date_publication": "2026-12-15",
+      "date_publication": "2026-12-16",
       "source": "arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/ygo/cloud-security-engineer-potsdam-295568"
+      "url": "https://www.arbeitnow.com/jobs/companies/assona-gmbh/conversational-ai-manager-voiceagent-phone-berlin-337581"
     },
     {
-      "titre": "Engineering Manager (f/m/d)",
-      "entreprise": "Sunday Gmbh",
-      "lieu": "Hamburg",
+      "titre": "E-Commerce Manager (m/w/d) Onlineshop und digitales Wachstum | Vollzeit | ab sofort",
+      "entreprise": "Pets Nature GmbH",
+      "lieu": "Berlin",
       "categorie": "Autre",
       "competences": [],
       "salaire_min": null,
       "salaire_max": null,
       "salaire_ref": null,
       "anomalie": false,
-      "date_publication": "2026-12-15",
+      "date_publication": "2026-12-16",
       "source": "arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/sunday-gmbh/engineering-manager-hamburg-247419"
+      "url": "https://www.arbeitnow.com/jobs/companies/pets-nature-gmbh/e-commerce-manager-onlineshop-und-digitales-wachstum-vollzeit-ab-sofort-berlin-371374"
     },
     {
-      "titre": "Software Engineer - Perception (m/f/d)",
-      "entreprise": "Quantum-Systems GmbH",
-      "lieu": "Gilching, Bayern, Germany",
+      "titre": "Senior Software Engineer, DOM LWS",
+      "entreprise": "mozilla",
+      "lieu": "Non precise",
       "categorie": "Developpement Logiciel",
       "competences": [
-        "Python",
-        "PyTorch",
-        "Git",
-        "Linux",
-        "Deep Learning"
+        "JavaScript",
+        "API"
       ],
       "salaire_min": null,
       "salaire_max": null,
       "salaire_ref": null,
       "anomalie": false,
-      "date_publication": "2026-12-15",
+      "date_publication": "2026-12-16",
       "source": "arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/software-engineer-perception-gilching-181887"
+      "url": "https://www.arbeitnow.com/jobs/companies/mozilla/senior-software-engineer-dom-lws-452643"
     },
     {
-      "titre": "Working Student – EMC/EMI Engineering (m/f/d)",
-      "entreprise": "Quantum-Systems GmbH",
-      "lieu": "Gilching, Bayern, Germany",
+      "titre": "Senior Security GRC Engineer",
+      "entreprise": "mozilla",
+      "lieu": "Non precise",
       "categorie": "Autre",
       "competences": [
-        "Go",
-        "Linux"
+        "Python",
+        "SQL"
       ],
       "salaire_min": null,
       "salaire_max": null,
       "salaire_ref": null,
       "anomalie": false,
-      "date_publication": "2026-12-15",
+      "date_publication": "2026-12-16",
       "source": "arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/working-student-emc-emi-engineering-gilching-237778"
+      "url": "https://www.arbeitnow.com/jobs/companies/mozilla/senior-security-grc-engineer-385916"
     },
     {
-      "titre": "Softwareentwickler (m/w/d)",
-      "entreprise": "Hypertrics GmbH",
-      "lieu": "Schutterwald, Baden-Württemberg, Deutschland",
-      "categorie": "Developpement Logiciel",
+      "titre": "UI/UX Engineer",
+      "entreprise": "Bsteuern",
+      "lieu": "Berlin",
+      "categorie": "Autre",
+      "competences": [],
+      "salaire_min": null,
+      "salaire_max": null,
+      "salaire_ref": null,
+      "anomalie": false,
+      "date_publication": "2026-12-16",
+      "source": "arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/bsteuern/ui-ux-engineer-berlin-49136"
+    },
+    {
+      "titre": "Product Engineer",
+      "entreprise": "Bsteuern",
+      "lieu": "Berlin",
+      "categorie": "Autre",
       "competences": [
+        "Python",
         "TypeScript"
       ],
       "salaire_min": null,
       "salaire_max": null,
       "salaire_ref": null,
       "anomalie": false,
-      "date_publication": "2026-12-15",
+      "date_publication": "2026-12-16",
       "source": "arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/hypertrics-gmbh/softwareentwickler-schutterwald-59906"
+      "url": "https://www.arbeitnow.com/jobs/companies/bsteuern/product-engineer-berlin-306164"
     },
     {
-      "titre": "Senior Software-Entwickler (m/w/d) – PHP/Symfony & React – Berlin - Hybrid",
-      "entreprise": "MRP My Recruitment Partners Ltd.",
-      "lieu": "Berlin, Brandenburg, Germany",
-      "categorie": "Developpement Logiciel",
-      "competences": [
-        "SQL",
-        "JavaScript",
-        "Docker",
-        "Git",
-        "MySQL",
-        "API"
-      ],
-      "salaire_min": null,
-      "salaire_max": null,
-      "salaire_ref": null,
-      "anomalie": false,
-      "date_publication": "2026-12-15",
-      "source": "arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/mrp-my-recruitment-partners-ltd/senior-software-entwickler-php-symfony-react-berlin-hybrid-312444"
-    },
-    {
-      "titre": "Engineering Manager Embedded",
-      "entreprise": "Qwello.eu",
-      "lieu": "Munich, Bavaria",
+      "titre": "IT Enterprise Architekt (m/w/d)",
+      "entreprise": "Pixida Group",
+      "lieu": "Munich",
       "categorie": "Autre",
-      "competences": [
-        "Python",
-        "Excel",
-        "Linux"
-      ],
+      "competences": [],
       "salaire_min": null,
       "salaire_max": null,
       "salaire_ref": null,
       "anomalie": false,
-      "date_publication": "2026-12-15",
+      "date_publication": "2026-12-16",
       "source": "arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/qwelloeu/engineering-manager-embedded-munich-bavaria-223404"
-    },
-    {
-      "titre": "Enterprise Account Executive (f/m/d)",
-      "entreprise": "Markt Pilot",
-      "lieu": "Stuttgart",
-      "categorie": "Autre",
-      "competences": [
-        "Go"
-      ],
-      "salaire_min": null,
-      "salaire_max": null,
-      "salaire_ref": null,
-      "anomalie": false,
-      "date_publication": "2026-12-15",
-      "source": "arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/markt-pilot/enterprise-account-executive-stuttgart-497019"
-    },
-    {
-      "titre": "InnoMaster Softwareentwicklung (berufsbegleitendes Masterstudium) - WiSe27",
-      "entreprise": "Innogames",
-      "lieu": "Hamburg",
-      "categorie": "Developpement Logiciel",
-      "competences": [
-        "Java"
-      ],
-      "salaire_min": null,
-      "salaire_max": null,
-      "salaire_ref": null,
-      "anomalie": false,
-      "date_publication": "2026-12-15",
-      "source": "arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/innogames/innomaster-softwareentwicklung-berufsbegleitendes-masterstudium-wise27-hamburg-493694"
+      "url": "https://www.arbeitnow.com/jobs/companies/pixida-group/it-enterprise-architekt-munich-434305"
     },
     {
       "titre": "Senior Data Engineer - Azure Cloud - german speaking (m/w/d)",
@@ -2526,321 +2455,157 @@
       "salaire_max": null,
       "salaire_ref": null,
       "anomalie": false,
-      "date_publication": "2026-12-15",
+      "date_publication": "2026-12-16",
       "source": "arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/krallmann-ag/senior-data-engineer-azure-cloud-german-speaking-berlin-8711"
+      "url": "https://www.arbeitnow.com/jobs/companies/krallmann-ag/senior-data-engineer-azure-cloud-german-speaking-berlin-163964"
     },
     {
-      "titre": "Data Center Technician (m/f/d)",
-      "entreprise": "CBRE Global Workplace Solutions / Data Center Solutions",
-      "lieu": "Hanau",
-      "categorie": "Data Science",
-      "competences": [],
-      "salaire_min": null,
-      "salaire_max": null,
-      "salaire_ref": null,
-      "anomalie": false,
-      "date_publication": "2026-12-15",
-      "source": "arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/cbre-global-workplace-solutions-data-center-solutions/data-center-technician-hanau-66150"
-    },
-    {
-      "titre": "Founder's Associate Intern: Growth & Sales (m/w/d)",
-      "entreprise": "Doctario GmbH",
-      "lieu": "Munich",
-      "categorie": "Data Science",
-      "competences": [],
-      "salaire_min": null,
-      "salaire_max": null,
-      "salaire_ref": null,
-      "anomalie": false,
-      "date_publication": "2026-12-15",
-      "source": "arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/doctario-gmbh/founders-associate-intern-growth-sales-munich-457611"
-    },
-    {
-      "titre": "Working Student (m/w/d) – AI Developer",
-      "entreprise": "Cyber Insight GmbH",
-      "lieu": "Berlin",
-      "categorie": "Data Science",
-      "competences": [
-        "Python",
-        "Docker",
-        "Machine Learning",
-        "PostgreSQL",
-        "FastAPI"
-      ],
-      "salaire_min": null,
-      "salaire_max": null,
-      "salaire_ref": null,
-      "anomalie": false,
-      "date_publication": "2026-12-15",
-      "source": "arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/cyber-insight-gmbh/working-student-ai-developer-berlin-277420"
-    },
-    {
-      "titre": "(Junior) Software Developer (m/w/d)",
-      "entreprise": "Epic Brands GmbH",
-      "lieu": "Berlin",
-      "categorie": "Developpement Logiciel",
-      "competences": [
-        "TypeScript"
-      ],
-      "salaire_min": null,
-      "salaire_max": null,
-      "salaire_ref": null,
-      "anomalie": false,
-      "date_publication": "2026-12-15",
-      "source": "arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/epic-brands-gmbh/junior-software-developer-berlin-27702"
-    },
-    {
-      "titre": "Programmierer/Inbetriebnehmer (m/w/d)",
-      "entreprise": "PURPLAN GmbH",
-      "lieu": "Wallenhorst",
-      "categorie": "Autre",
-      "competences": [],
-      "salaire_min": null,
-      "salaire_max": null,
-      "salaire_ref": null,
-      "anomalie": false,
-      "date_publication": "2026-12-15",
-      "source": "arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/purplan-gmbh/programmierer-inbetriebnehmer-wallenhorst-9212"
-    },
-    {
-      "titre": "Software Engineering Intern: AI & Fullstack (m/w/d)",
-      "entreprise": "Doctario GmbH",
-      "lieu": "Munich",
-      "categorie": "Developpement Logiciel",
-      "competences": [
-        "Python",
-        "TypeScript"
-      ],
-      "salaire_min": null,
-      "salaire_max": null,
-      "salaire_ref": null,
-      "anomalie": false,
-      "date_publication": "2026-12-15",
-      "source": "arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/doctario-gmbh/software-engineering-intern-ai-fullstack-munich-440810"
-    },
-    {
-      "titre": "AI Engineer: LLMs & Applied AI (m/w/d)",
-      "entreprise": "Doctario GmbH",
-      "lieu": "Munich",
-      "categorie": "Autre",
-      "competences": [
-        "Python"
-      ],
-      "salaire_min": null,
-      "salaire_max": null,
-      "salaire_ref": null,
-      "anomalie": false,
-      "date_publication": "2026-12-15",
-      "source": "arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/doctario-gmbh/ai-engineer-llms-applied-ai-munich-58029"
-    },
-    {
-      "titre": "Software Engineer: Fullstack & AI (m/w/d)",
-      "entreprise": "Doctario GmbH",
-      "lieu": "Munich",
-      "categorie": "Developpement Logiciel",
-      "competences": [],
-      "salaire_min": null,
-      "salaire_max": null,
-      "salaire_ref": null,
-      "anomalie": false,
-      "date_publication": "2026-12-15",
-      "source": "arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/doctario-gmbh/software-engineer-fullstack-ai-munich-424495"
-    },
-    {
-      "titre": "Junior Backend Engineer (all genders) - Berlin (hybrid)",
-      "entreprise": "Linro",
-      "lieu": "Berlin, Germany",
-      "categorie": "Developpement Logiciel",
+      "titre": "Senior Analytics Engineer",
+      "entreprise": "sonyinteractiveentertainmentglobal",
+      "lieu": "London",
+      "categorie": "Business Intelligence",
       "competences": [
         "SQL",
-        "Go",
-        "Kubernetes",
-        "AWS",
-        "Azure",
-        "GCP"
-      ],
-      "salaire_min": null,
-      "salaire_max": null,
-      "salaire_ref": null,
-      "anomalie": false,
-      "date_publication": "2026-12-15",
-      "source": "arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/linro/junior-backend-engineer-all-genders-berlin-hybrid-448170"
-    },
-    {
-      "titre": "(Senior) DevOps Engineer (all genders)",
-      "entreprise": "Holidu",
-      "lieu": "Munich",
-      "categorie": "DevOps / Cloud",
-      "competences": [
-        "Python",
-        "Go",
-        "Docker",
-        "Kubernetes",
-        "AWS",
-        "Linux"
-      ],
-      "salaire_min": null,
-      "salaire_max": null,
-      "salaire_ref": null,
-      "anomalie": false,
-      "date_publication": "2026-12-15",
-      "source": "arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/holidu/senior-devops-engineer-all-genders-munich-135708"
-    },
-    {
-      "titre": "DevOps Engineer (all genders)",
-      "entreprise": "Holidu",
-      "lieu": "Munich",
-      "categorie": "DevOps / Cloud",
-      "competences": [
-        "Python",
-        "Go",
-        "Docker",
-        "Kubernetes",
-        "AWS",
-        "Linux"
-      ],
-      "salaire_min": null,
-      "salaire_max": null,
-      "salaire_ref": null,
-      "anomalie": false,
-      "date_publication": "2026-12-15",
-      "source": "arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/holidu/devops-engineer-all-genders-munich-68489"
-    },
-    {
-      "titre": "Teamleiter Sekundärtechnik (m/w/d) | Mittelspannung",
-      "entreprise": "Riverstate Premium Recruiting",
-      "lieu": "Berlin",
-      "categorie": "Autre",
-      "competences": [],
-      "salaire_min": null,
-      "salaire_max": null,
-      "salaire_ref": null,
-      "anomalie": false,
-      "date_publication": "2026-12-15",
-      "source": "arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/riverstate-premium-recruiting/teamleiter-sekundartechnik-mittelspannung-berlin-346328"
-    },
-    {
-      "titre": "AI Systems & Automation Engineer",
-      "entreprise": "Jobgether",
-      "lieu": "Germany",
-      "categorie": "Autre",
-      "competences": [
-        "Python",
         "JavaScript",
-        "TypeScript"
+        "Airflow",
+        "Power BI",
+        "Tableau",
+        "AWS"
       ],
       "salaire_min": null,
       "salaire_max": null,
       "salaire_ref": null,
       "anomalie": false,
-      "date_publication": "2026-12-15",
+      "date_publication": "2026-12-16",
       "source": "arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/jobgether/ai-systems-automation-engineer-germany-309152"
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/sonyinteractiveentertainmentglobal/senior-analytics-engineer-london-75541"
     },
     {
-      "titre": "Microsoft Modern Work Architect (m/w/d)",
-      "entreprise": "Skaylink",
-      "lieu": "Garching bei München, Bayern",
-      "categorie": "Autre",
-      "competences": [
-        "Azure"
-      ],
-      "salaire_min": null,
-      "salaire_max": null,
-      "salaire_ref": null,
-      "anomalie": false,
-      "date_publication": "2026-12-15",
-      "source": "arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/skaylink/microsoft-modern-work-architect-garching-bei-munchen-bayern-330922"
-    },
-    {
-      "titre": "TechLead (all Genders)",
-      "entreprise": "Global Side GmbH",
-      "lieu": "Munich",
-      "categorie": "DevOps / Cloud",
+      "titre": "Forward Deployed Engineer, UKI",
+      "entreprise": "Telnyx",
+      "lieu": "London",
+      "categorie": "Data Engineering",
       "competences": [
         "Python",
-        "Java",
-        "Docker",
+        "SQL",
+        "TypeScript",
+        "Go",
         "Kubernetes",
-        "Spark",
         "Kafka",
-        "AWS",
-        "Azure",
-        "Linux",
-        "PostgreSQL"
-      ],
-      "salaire_min": null,
-      "salaire_max": null,
-      "salaire_ref": null,
-      "anomalie": false,
-      "date_publication": "2026-12-15",
-      "source": "arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/global-side-gmbh/techlead-all-genders-munich-345924"
-    },
-    {
-      "titre": "Senior Consultant SAP – Retail, Public & Utilities (m/w/d)",
-      "entreprise": "mi.ro Personalvermittlung",
-      "lieu": "Berlin",
-      "categorie": "Autre",
-      "competences": [],
-      "salaire_min": null,
-      "salaire_max": null,
-      "salaire_ref": null,
-      "anomalie": false,
-      "date_publication": "2026-12-15",
-      "source": "arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/miro-personalvermittlung/senior-consultant-sap-retail-public-utilities-berlin-253844"
-    },
-    {
-      "titre": "Solutions Manager EMEA - Lifecycle & Professional Services",
-      "entreprise": "TES AMM Central Europe GmbH",
-      "lieu": "Recklinghausen",
-      "categorie": "Autre",
-      "competences": [],
-      "salaire_min": null,
-      "salaire_max": null,
-      "salaire_ref": null,
-      "anomalie": false,
-      "date_publication": "2026-12-15",
-      "source": "arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/tes-amm-central-europe-gmbh/solutions-manager-emea-lifecycle-professional-services-recklinghausen-71350"
-    },
-    {
-      "titre": "Engineering Manager - IAM (f/m/d)",
-      "entreprise": "Apaleo",
-      "lieu": "Berlin, Germany",
-      "categorie": "Data Science",
-      "competences": [
-        "AWS",
+        "MySQL",
+        "ETL",
         "API"
       ],
       "salaire_min": null,
       "salaire_max": null,
       "salaire_ref": null,
       "anomalie": false,
-      "date_publication": "2026-12-15",
+      "date_publication": "2026-12-16",
       "source": "arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/apaleo/engineering-manager-iam-berlin-61931"
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/telnyx/forward-deployed-engineer-uki-london-487845"
     },
     {
-      "titre": "Technical Software Project Manager",
-      "entreprise": "Riverlane",
+      "titre": "Solutions Architect - UK/I",
+      "entreprise": "Endorlabs",
+      "lieu": "London",
+      "categorie": "Autre",
+      "competences": [
+        "Go",
+        "Git",
+        "MongoDB"
+      ],
+      "salaire_min": null,
+      "salaire_max": null,
+      "salaire_ref": null,
+      "anomalie": false,
+      "date_publication": "2026-12-16",
+      "source": "arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/endorlabs/solutions-architect-uk-i-london-20831"
+    },
+    {
+      "titre": "Associate Director, Data Science and Solutions, UK",
+      "entreprise": "wppmedia",
+      "lieu": "Leeds; London",
+      "categorie": "Data Science",
+      "competences": [
+        "Python",
+        "SQL",
+        "Go",
+        "Docker",
+        "Pandas",
+        "NumPy",
+        "Scikit-learn",
+        "AWS",
+        "Azure",
+        "Git",
+        "Machine Learning"
+      ],
+      "salaire_min": null,
+      "salaire_max": null,
+      "salaire_ref": null,
+      "anomalie": false,
+      "date_publication": "2026-12-16",
+      "source": "arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/wppmedia/associate-director-data-science-and-solutions-uk-leeds-london-391136"
+    },
+    {
+      "titre": "AI Engineer - Sales and Marketing",
+      "entreprise": "DataCamp",
+      "lieu": "London, England, United Kingdom",
+      "categorie": "Autre",
+      "competences": [
+        "Python",
+        "SQL",
+        "TypeScript",
+        "Airflow",
+        "API"
+      ],
+      "salaire_min": null,
+      "salaire_max": null,
+      "salaire_ref": null,
+      "anomalie": false,
+      "date_publication": "2026-12-16",
+      "source": "arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/datacamp/ai-engineer-sales-and-marketing-london-199191"
+    },
+    {
+      "titre": "Senior IT Support Engineer (4-month contract, outside IR-35)",
+      "entreprise": "Zable",
+      "lieu": "London",
+      "categorie": "Data Science",
+      "competences": [
+        "Machine Learning"
+      ],
+      "salaire_min": null,
+      "salaire_max": null,
+      "salaire_ref": null,
+      "anomalie": false,
+      "date_publication": "2026-12-16",
+      "source": "arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/zable/senior-it-support-engineer-4-month-contract-outside-ir-35-london-400552"
+    },
+    {
+      "titre": "Lead Data Scientist",
+      "entreprise": "Faculty",
+      "lieu": "London",
+      "categorie": "Data Science",
+      "competences": [
+        "Excel",
+        "Machine Learning"
+      ],
+      "salaire_min": null,
+      "salaire_max": null,
+      "salaire_ref": null,
+      "anomalie": false,
+      "date_publication": "2026-12-16",
+      "source": "arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/faculty/lead-data-scientist-london-199109"
+    },
+    {
+      "titre": "Product Engineer | Design Engineering Knowledge",
+      "entreprise": "Neuralconcept",
       "lieu": "Cambridge",
-      "categorie": "Developpement Logiciel",
+      "categorie": "Autre",
       "competences": [
         "Python",
         "Git"
@@ -2851,149 +2616,224 @@
       "anomalie": false,
       "date_publication": "2026-12-16",
       "source": "arbeitnow",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/riverlane/technical-software-project-manager-cambridge-474369"
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/neuralconcept/product-engineer-design-engineering-knowledge-cambridge-108578"
     },
     {
-      "titre": "Marketing Automation Engineer",
-      "entreprise": "United Media",
-      "lieu": "London, England, United Kingdom",
+      "titre": "Marketing Analytics Coordinator",
+      "entreprise": "eucalyptus",
+      "lieu": "Non precise",
       "categorie": "Autre",
-      "competences": [],
+      "competences": [
+        "Excel"
+      ],
       "salaire_min": null,
       "salaire_max": null,
       "salaire_ref": null,
       "anomalie": false,
-      "date_publication": "2026-12-15",
+      "date_publication": "2026-12-16",
       "source": "arbeitnow",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/united-media/marketing-automation-engineer-london-266144"
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/eucalyptus/marketing-analytics-coordinator-424462"
     },
     {
-      "titre": "Growth Analytics Associate",
-      "entreprise": "United Media",
-      "lieu": "London, England, United Kingdom",
-      "categorie": "Data Science",
-      "competences": [],
-      "salaire_min": null,
-      "salaire_max": null,
-      "salaire_ref": null,
-      "anomalie": false,
-      "date_publication": "2026-12-15",
-      "source": "arbeitnow",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/united-media/growth-analytics-associate-london-6828"
-    },
-    {
-      "titre": "Go-To-Market Engineer",
-      "entreprise": "United Media",
-      "lieu": "London, England, United Kingdom",
+      "titre": "Staff Application Security Engineer",
+      "entreprise": "Samsara",
+      "lieu": "Non precise",
       "categorie": "Autre",
-      "competences": [],
-      "salaire_min": null,
-      "salaire_max": null,
-      "salaire_ref": null,
-      "anomalie": false,
-      "date_publication": "2026-12-15",
-      "source": "arbeitnow",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/united-media/go-to-market-engineer-london-336138"
-    },
-    {
-      "titre": "AI Engineering, Growth",
-      "entreprise": "United Media",
-      "lieu": "London, England, United Kingdom",
-      "categorie": "Autre",
-      "competences": [],
-      "salaire_min": null,
-      "salaire_max": null,
-      "salaire_ref": null,
-      "anomalie": false,
-      "date_publication": "2026-12-15",
-      "source": "arbeitnow",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/united-media/ai-engineering-growth-london-349997"
-    },
-    {
-      "titre": "AI Engineer",
-      "entreprise": "United Media",
-      "lieu": "London, England, United Kingdom",
-      "categorie": "Autre",
-      "competences": [],
-      "salaire_min": null,
-      "salaire_max": null,
-      "salaire_ref": null,
-      "anomalie": false,
-      "date_publication": "2026-12-15",
-      "source": "arbeitnow",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/united-media/ai-engineer-london-53835"
-    },
-    {
-      "titre": "AI Engineer, Growth",
-      "entreprise": "United Media",
-      "lieu": "London, England, United Kingdom",
-      "categorie": "Autre",
-      "competences": [],
-      "salaire_min": null,
-      "salaire_max": null,
-      "salaire_ref": null,
-      "anomalie": false,
-      "date_publication": "2026-12-15",
-      "source": "arbeitnow",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/united-media/ai-engineer-growth-london-9155"
-    },
-    {
-      "titre": "AI Automation Engineer",
-      "entreprise": "United Media",
-      "lieu": "London, England, United Kingdom",
-      "categorie": "Autre",
-      "competences": [],
-      "salaire_min": null,
-      "salaire_max": null,
-      "salaire_ref": null,
-      "anomalie": false,
-      "date_publication": "2026-12-15",
-      "source": "arbeitnow",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/united-media/ai-automation-engineer-london-150975"
-    },
-    {
-      "titre": "Agentic Marketing Engineer",
-      "entreprise": "United Media",
-      "lieu": "London, England, United Kingdom",
-      "categorie": "Autre",
-      "competences": [],
-      "salaire_min": null,
-      "salaire_max": null,
-      "salaire_ref": null,
-      "anomalie": false,
-      "date_publication": "2026-12-15",
-      "source": "arbeitnow",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/united-media/agentic-marketing-engineer-london-265396"
-    },
-    {
-      "titre": "Senior Software Engineering Manager",
-      "entreprise": "Fanduel",
-      "lieu": "Edinburgh",
-      "categorie": "Developpement Logiciel",
       "competences": [
         "Python",
-        "Java",
+        "JavaScript",
+        "Go",
         "AWS"
       ],
       "salaire_min": null,
       "salaire_max": null,
       "salaire_ref": null,
       "anomalie": false,
-      "date_publication": "2026-12-15",
+      "date_publication": "2026-12-16",
       "source": "arbeitnow",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/fanduel/senior-software-engineering-manager-edinburgh-172511"
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/samsara/staff-application-security-engineer-258323"
     },
     {
-      "titre": "Platform Engineer",
-      "entreprise": "Snyk",
-      "lieu": "United Kingdom - London Local",
-      "categorie": "DevOps / Cloud",
+      "titre": "Graduate Digital Designer",
+      "entreprise": "Quantum",
+      "lieu": "London",
+      "categorie": "Autre",
+      "competences": [],
+      "salaire_min": null,
+      "salaire_max": null,
+      "salaire_ref": null,
+      "anomalie": false,
+      "date_publication": "2026-12-16",
+      "source": "arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/quantum/graduate-digital-designer-london-82213"
+    },
+    {
+      "titre": "Digital Designer",
+      "entreprise": "Quantum",
+      "lieu": "London",
+      "categorie": "Autre",
+      "competences": [],
+      "salaire_min": null,
+      "salaire_max": null,
+      "salaire_ref": null,
+      "anomalie": false,
+      "date_publication": "2026-12-16",
+      "source": "arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/quantum/digital-designer-london-444823"
+    },
+    {
+      "titre": "Forward Deployed Engineer, France",
+      "entreprise": "Telnyx54",
+      "lieu": "Paris",
+      "categorie": "Data Engineering",
       "competences": [
         "Python",
+        "SQL",
         "TypeScript",
-        "R",
         "Go",
         "Kubernetes",
+        "Kafka",
+        "MySQL",
+        "ETL",
+        "API"
+      ],
+      "salaire_min": null,
+      "salaire_max": null,
+      "salaire_ref": null,
+      "anomalie": false,
+      "date_publication": "2026-12-16",
+      "source": "arbeitnow",
+      "url": "https://www.arbeitnow.fr/jobs/companies/telnyx54/forward-deployed-engineer-france-paris-178320"
+    },
+    {
+      "titre": "Développeur Expérimenté H/F",
+      "entreprise": "Ecilia",
+      "lieu": "LYON, Auvergne-Rhône-Alpes, France",
+      "categorie": "Autre",
+      "competences": [
+        "JavaScript",
+        "Docker",
+        "Git"
+      ],
+      "salaire_min": null,
+      "salaire_max": null,
+      "salaire_ref": null,
+      "anomalie": false,
+      "date_publication": "2026-12-16",
+      "source": "arbeitnow",
+      "url": "https://www.arbeitnow.fr/jobs/companies/ecilia/developpeur-experimente-h-f-lyon-498055"
+    },
+    {
+      "titre": "Responsable projet Informatique H/F",
+      "entreprise": "Ecilia",
+      "lieu": "LYON, Auvergne-Rhône-Alpes, France",
+      "categorie": "Autre",
+      "competences": [
+        "Go"
+      ],
+      "salaire_min": null,
+      "salaire_max": null,
+      "salaire_ref": null,
+      "anomalie": false,
+      "date_publication": "2026-12-16",
+      "source": "arbeitnow",
+      "url": "https://www.arbeitnow.fr/jobs/companies/ecilia/responsable-projet-informatique-h-f-lyon-233904"
+    },
+    {
+      "titre": "Technicien(ne) Support Client Software H/F",
+      "entreprise": "Ecilia",
+      "lieu": "LYON, Auvergne-Rhône-Alpes, France",
+      "categorie": "Developpement Logiciel",
+      "competences": [
+        "SQL",
+        "Excel",
+        "API"
+      ],
+      "salaire_min": null,
+      "salaire_max": null,
+      "salaire_ref": null,
+      "anomalie": false,
+      "date_publication": "2026-12-16",
+      "source": "arbeitnow",
+      "url": "https://www.arbeitnow.fr/jobs/companies/ecilia/technicienne-support-client-software-h-f-lyon-34443"
+    },
+    {
+      "titre": "Stage de découverte - Informatique / Méthodes / Communication",
+      "entreprise": "Getlink",
+      "lieu": "Coquelles, Hauts-de-France, France",
+      "categorie": "Autre",
+      "competences": [],
+      "salaire_min": null,
+      "salaire_max": null,
+      "salaire_ref": null,
+      "anomalie": false,
+      "date_publication": "2026-12-16",
+      "source": "arbeitnow",
+      "url": "https://www.arbeitnow.fr/jobs/companies/getlink/stage-de-decouverte-informatique-methodes-communication-coquelles-109751"
+    },
+    {
+      "titre": "Stage opérationnel - Informatique / Méthodes / Communication",
+      "entreprise": "Getlink",
+      "lieu": "Coquelles, Hauts-de-France, France",
+      "categorie": "Autre",
+      "competences": [],
+      "salaire_min": null,
+      "salaire_max": null,
+      "salaire_ref": null,
+      "anomalie": false,
+      "date_publication": "2026-12-16",
+      "source": "arbeitnow",
+      "url": "https://www.arbeitnow.fr/jobs/companies/getlink/stage-operationnel-informatique-methodes-communication-coquelles-131117"
+    },
+    {
+      "titre": "Data Governance Lead (H/F)",
+      "entreprise": "Getlink",
+      "lieu": "Coquelles, Hauts-de-France, France",
+      "categorie": "Autre",
+      "competences": [],
+      "salaire_min": null,
+      "salaire_max": null,
+      "salaire_ref": null,
+      "anomalie": false,
+      "date_publication": "2026-12-16",
+      "source": "arbeitnow",
+      "url": "https://www.arbeitnow.fr/jobs/companies/getlink/data-governance-lead-h-f-coquelles-479840"
+    },
+    {
+      "titre": "Senior Technicien / Technicien.ne Expert.e Systèmes Mécaniques (H/F)",
+      "entreprise": "Getlink",
+      "lieu": "Coquelles, Hauts-de-France, France",
+      "categorie": "Autre",
+      "competences": [],
+      "salaire_min": null,
+      "salaire_max": null,
+      "salaire_ref": null,
+      "anomalie": false,
+      "date_publication": "2026-12-16",
+      "source": "arbeitnow",
+      "url": "https://www.arbeitnow.fr/jobs/companies/getlink/senior-technicien-technicienne-experte-systemes-mecaniques-h-f-coquelles-268560"
+    },
+    {
+      "titre": "Responsable Télécommunications et Systèmes de contrôle (H/F)",
+      "entreprise": "Getlink",
+      "lieu": "Coquelles, Hauts-de-France, France",
+      "categorie": "Autre",
+      "competences": [],
+      "salaire_min": null,
+      "salaire_max": null,
+      "salaire_ref": null,
+      "anomalie": false,
+      "date_publication": "2026-12-16",
+      "source": "arbeitnow",
+      "url": "https://www.arbeitnow.fr/jobs/companies/getlink/responsable-telecommunications-et-systemes-de-controle-h-f-coquelles-272078"
+    },
+    {
+      "titre": "Solutions Architect, Enterprise",
+      "entreprise": "Dust",
+      "lieu": "Paris",
+      "categorie": "Business Intelligence",
+      "competences": [
+        "Power BI",
         "AWS",
         "Azure",
         "GCP"
@@ -3002,82 +2842,15 @@
       "salaire_max": null,
       "salaire_ref": null,
       "anomalie": false,
-      "date_publication": "2026-12-15",
+      "date_publication": "2026-12-16",
       "source": "arbeitnow",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/snyk/platform-engineer-london-391289"
+      "url": "https://www.arbeitnow.fr/jobs/companies/dust/solutions-architect-enterprise-paris-71434"
     },
     {
-      "titre": "Head of DevOps | Global Operations & Automation",
-      "entreprise": "OnTarget Communications",
-      "lieu": "London, Greater London, United Kingdom",
-      "categorie": "DevOps / Cloud",
-      "competences": [
-        "Python",
-        "Docker",
-        "Git",
-        "Linux",
-        "MySQL"
-      ],
-      "salaire_min": null,
-      "salaire_max": null,
-      "salaire_ref": null,
-      "anomalie": false,
-      "date_publication": "2026-12-15",
-      "source": "arbeitnow",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/ontarget-communications/head-of-devops-global-operations-automation-london-180530"
-    },
-    {
-      "titre": "Sr. Product Manager",
-      "entreprise": "Contentstack",
+      "titre": "Staff Security Vulnerability Management Engineer",
+      "entreprise": "mozilla",
       "lieu": "Non precise",
-      "categorie": "Autre",
-      "competences": [
-        "Go"
-      ],
-      "salaire_min": null,
-      "salaire_max": null,
-      "salaire_ref": null,
-      "anomalie": false,
-      "date_publication": "2026-12-15",
-      "source": "arbeitnow",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/contentstack/sr-product-manager-203392"
-    },
-    {
-      "titre": "Senior Solutions Architect - FP&A",
-      "entreprise": "Anaplan",
-      "lieu": "London",
-      "categorie": "Autre",
-      "competences": [],
-      "salaire_min": null,
-      "salaire_max": null,
-      "salaire_ref": null,
-      "anomalie": false,
-      "date_publication": "2026-12-15",
-      "source": "arbeitnow",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/anaplan/senior-solutions-architect-fpa-london-259790"
-    },
-    {
-      "titre": "Learning Solution Architect - AI Engineering",
-      "entreprise": "Datacamp",
-      "lieu": "Non precise",
-      "categorie": "Autre",
-      "competences": [
-        "Deep Learning",
-        "NLP"
-      ],
-      "salaire_min": null,
-      "salaire_max": null,
-      "salaire_ref": null,
-      "anomalie": false,
-      "date_publication": "2026-12-15",
-      "source": "arbeitnow",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/datacamp/learning-solution-architect-ai-engineering-297003"
-    },
-    {
-      "titre": "Intern - Digital Art Director - Paris",
-      "entreprise": "Artefactjobs",
-      "lieu": "9th arrondissement of Paris, 75009, Paris",
-      "categorie": "Autre",
+      "categorie": "Business Intelligence",
       "competences": [],
       "salaire_min": null,
       "salaire_max": null,
@@ -3085,17 +2858,41 @@
       "anomalie": false,
       "date_publication": "2026-12-16",
       "source": "arbeitnow",
-      "url": "https://www.arbeitnow.fr/jobs/companies/artefactjobs/intern-digital-art-director-paris-9th-arrondissement-of-paris-75009-paris-458003"
+      "url": "https://www.arbeitnow.fr/jobs/companies/mozilla/staff-security-vulnerability-management-engineer-148209"
     },
     {
-      "titre": "Data Scientist",
-      "entreprise": "Uncovr",
+      "titre": "Consultant Développeur Marketing Technology (CRM & Data) – 3 à 5 ans d’expérience",
+      "entreprise": "Vmlenterprisesolutions",
+      "lieu": "Paris",
+      "categorie": "Autre",
+      "competences": [
+        "Python",
+        "SQL",
+        "Java",
+        "JavaScript",
+        "AWS"
+      ],
+      "salaire_min": null,
+      "salaire_max": null,
+      "salaire_ref": null,
+      "anomalie": false,
+      "date_publication": "2026-12-16",
+      "source": "arbeitnow",
+      "url": "https://www.arbeitnow.fr/jobs/companies/vmlenterprisesolutions/consultant-developpeur-marketing-technology-crm-data-3-a-5-ans-dexperience-paris-287345"
+    },
+    {
+      "titre": "Consultant Data Analyst Marketing - F/H",
+      "entreprise": "Vmlenterprisesolutions",
       "lieu": "Paris",
       "categorie": "Data Science",
       "competences": [
         "Python",
         "SQL",
-        "Machine Learning"
+        "R",
+        "Tableau",
+        "AWS",
+        "Machine Learning",
+        "Deep Learning"
       ],
       "salaire_min": null,
       "salaire_max": null,
@@ -3103,30 +2900,14 @@
       "anomalie": false,
       "date_publication": "2026-12-16",
       "source": "arbeitnow",
-      "url": "https://www.arbeitnow.fr/jobs/companies/uncovr/data-scientist-paris-446765"
+      "url": "https://www.arbeitnow.fr/jobs/companies/vmlenterprisesolutions/consultant-data-analyst-marketing-f-h-paris-314964"
     },
     {
-      "titre": "Data Partnerships Lead",
-      "entreprise": "Uncovr",
+      "titre": "Security & Compliance Operations Lead",
+      "entreprise": "Joko",
       "lieu": "Paris",
-      "categorie": "Autre",
-      "competences": [],
-      "salaire_min": null,
-      "salaire_max": null,
-      "salaire_ref": null,
-      "anomalie": false,
-      "date_publication": "2026-12-16",
-      "source": "arbeitnow",
-      "url": "https://www.arbeitnow.fr/jobs/companies/uncovr/data-partnerships-lead-paris-444803"
-    },
-    {
-      "titre": "Principal Forward Deployed Engineer",
-      "entreprise": "UiPath",
-      "lieu": "Paris",
-      "categorie": "Autre",
+      "categorie": "Data Science",
       "competences": [
-        "Python",
-        "TypeScript",
         "Go"
       ],
       "salaire_min": null,
@@ -3135,12 +2916,284 @@
       "anomalie": false,
       "date_publication": "2026-12-16",
       "source": "arbeitnow",
-      "url": "https://www.arbeitnow.fr/jobs/companies/uipath/principal-forward-deployed-engineer-paris-58751"
+      "url": "https://www.arbeitnow.fr/jobs/companies/joko/security-compliance-operations-lead-paris-438690"
     },
     {
-      "titre": "Director, Strategic Accounts - AI Data Solutions",
-      "entreprise": "TransPerfect",
-      "lieu": "Paris, Île-de-France, France",
+      "titre": "Responsable du Développement Commercial- Secteur Est (H/F)",
+      "entreprise": "Rain for Rent International",
+      "lieu": "Mulhouse",
+      "categorie": "Data Science",
+      "competences": [],
+      "salaire_min": null,
+      "salaire_max": null,
+      "salaire_ref": null,
+      "anomalie": false,
+      "date_publication": "2026-12-16",
+      "source": "arbeitnow",
+      "url": "https://www.arbeitnow.fr/jobs/companies/rain-for-rent-international/responsable-du-developpement-commercial-secteur-est-h-f-mulhouse-255758"
+    },
+    {
+      "titre": "Pre-sales Technical EDI Solutions Engineer (f/m/d) - with German or Spanish",
+      "entreprise": "ecosio",
+      "lieu": "Austria, Germany, Spain, UK, Italy, Hungary, Portugal, Croatia",
+      "categorie": "Autre",
+      "competences": [],
+      "salaire_min": null,
+      "salaire_max": null,
+      "salaire_ref": null,
+      "anomalie": false,
+      "date_publication": "2026-12-16",
+      "source": "arbeitnow",
+      "url": "https://www.arbeitnow.fr/jobs/companies/ecosio/pre-sales-technical-edi-solutions-engineer-with-german-or-spanish-austria-germany-spain-uk-italy-hungary-portugal-croatia-265719"
+    },
+    {
+      "titre": "Observability Architect | France | Remote",
+      "entreprise": "grafanalabs",
+      "lieu": "Non precise",
+      "categorie": "DevOps / Cloud",
+      "competences": [
+        "Go",
+        "Kubernetes"
+      ],
+      "salaire_min": null,
+      "salaire_max": null,
+      "salaire_ref": null,
+      "anomalie": false,
+      "date_publication": "2026-12-16",
+      "source": "arbeitnow",
+      "url": "https://www.arbeitnow.fr/jobs/companies/grafanalabs/observability-architect-france-remote-305120"
+    },
+    {
+      "titre": "Senior IT Delivery Lead (m/w/d) - Genesys Cloud CX Migration & BSI CRM (Ref.Nr.: 48601)",
+      "entreprise": "Wavestone Germany AG",
+      "lieu": "Zürich",
+      "categorie": "DevOps / Cloud",
+      "competences": [],
+      "salaire_min": null,
+      "salaire_max": null,
+      "salaire_ref": null,
+      "anomalie": false,
+      "date_publication": "2026-12-16",
+      "source": "arbeitnow",
+      "url": "https://www.arbeitnow.ch/jobs/companies/wavestone-germany-ag/senior-it-delivery-lead-genesys-cloud-cx-migration-bsi-crm-refnr-48601-zurich-257816"
+    },
+    {
+      "titre": "Senior System Engineer Physical Workplace",
+      "entreprise": "Aveniq AG",
+      "lieu": "Baden, Aargau, Schweiz",
+      "categorie": "Autre",
+      "competences": [],
+      "salaire_min": null,
+      "salaire_max": null,
+      "salaire_ref": null,
+      "anomalie": false,
+      "date_publication": "2026-12-16",
+      "source": "arbeitnow",
+      "url": "https://www.arbeitnow.ch/jobs/companies/aveniq-ag/senior-system-engineer-physical-workplace-baden-380460"
+    },
+    {
+      "titre": "Senior Avionics Engineer (EASA B2) - Heavy Maintenance",
+      "entreprise": "OnTarget Communications",
+      "lieu": "Basel, Basel-Stadt, Switzerland",
+      "categorie": "Autre",
+      "competences": [],
+      "salaire_min": null,
+      "salaire_max": null,
+      "salaire_ref": null,
+      "anomalie": false,
+      "date_publication": "2026-12-16",
+      "source": "arbeitnow",
+      "url": "https://www.arbeitnow.ch/jobs/companies/ontarget-communications/senior-avionics-engineer-easa-b2-heavy-maintenance-basel-190860"
+    },
+    {
+      "titre": "PLC Software Engineer",
+      "entreprise": "Secheron S Dot A",
+      "lieu": "Satigny, Switzerland",
+      "categorie": "Developpement Logiciel",
+      "competences": [
+        "R"
+      ],
+      "salaire_min": null,
+      "salaire_max": null,
+      "salaire_ref": null,
+      "anomalie": false,
+      "date_publication": "2026-12-16",
+      "source": "arbeitnow",
+      "url": "https://www.arbeitnow.ch/jobs/companies/secheron-s-dot-a/plc-software-engineer-satigny-355219"
+    },
+    {
+      "titre": "Solution Engineer - Microsoft / Workplace",
+      "entreprise": "Coopers Group AG",
+      "lieu": "Zürich",
+      "categorie": "Autre",
+      "competences": [],
+      "salaire_min": null,
+      "salaire_max": null,
+      "salaire_ref": null,
+      "anomalie": false,
+      "date_publication": "2026-12-16",
+      "source": "arbeitnow",
+      "url": "https://www.arbeitnow.ch/jobs/companies/coopers-group-ag/solution-engineer-microsoft-workplace-zurich-240044"
+    },
+    {
+      "titre": "Senior Consultant Digital HR / SAP SuccessFactors (m/w/d)",
+      "entreprise": "GQS GmbH",
+      "lieu": "Zürich",
+      "categorie": "Autre",
+      "competences": [],
+      "salaire_min": null,
+      "salaire_max": null,
+      "salaire_ref": null,
+      "anomalie": false,
+      "date_publication": "2026-12-16",
+      "source": "arbeitnow",
+      "url": "https://www.arbeitnow.ch/jobs/companies/gqs-gmbh/senior-consultant-digital-hr-sap-successfactors-zurich-5095"
+    },
+    {
+      "titre": "Senior Solution Engineer Enterprise & Workplace Systems (22188 / 30-40%)",
+      "entreprise": "IQ Plus AG",
+      "lieu": "Winterthur",
+      "categorie": "Autre",
+      "competences": [
+        "Git"
+      ],
+      "salaire_min": null,
+      "salaire_max": null,
+      "salaire_ref": null,
+      "anomalie": false,
+      "date_publication": "2026-12-16",
+      "source": "arbeitnow",
+      "url": "https://www.arbeitnow.ch/jobs/companies/iq-plus-ag/senior-solution-engineer-enterprise-workplace-systems-22188-30-40-winterthur-33350"
+    },
+    {
+      "titre": "Data Engineer, Weather & Geospatial",
+      "entreprise": "Riverkin",
+      "lieu": "Zürich",
+      "categorie": "Data Science",
+      "competences": [
+        "Python",
+        "Airflow",
+        "Pandas",
+        "AWS",
+        "API"
+      ],
+      "salaire_min": null,
+      "salaire_max": null,
+      "salaire_ref": null,
+      "anomalie": false,
+      "date_publication": "2026-12-16",
+      "source": "arbeitnow",
+      "url": "https://www.arbeitnow.ch/jobs/companies/riverkin/data-engineer-weather-geospatial-zurich-167841"
+    },
+    {
+      "titre": "Fullstack Developer (Angular / PHP)",
+      "entreprise": "PROSTAFF Schweiz GmbH",
+      "lieu": "Bern",
+      "categorie": "Developpement Logiciel",
+      "competences": [
+        "JavaScript",
+        "API"
+      ],
+      "salaire_min": null,
+      "salaire_max": null,
+      "salaire_ref": null,
+      "anomalie": false,
+      "date_publication": "2026-12-16",
+      "source": "arbeitnow",
+      "url": "https://www.arbeitnow.ch/jobs/companies/prostaff-schweiz-gmbh/fullstack-developer-angular-php-bern-370312"
+    },
+    {
+      "titre": "Senior Consultant Digital HR / SAP SuccessFactors (m/w/d)",
+      "entreprise": "Entago AG",
+      "lieu": "Zürich",
+      "categorie": "Autre",
+      "competences": [],
+      "salaire_min": null,
+      "salaire_max": null,
+      "salaire_ref": null,
+      "anomalie": false,
+      "date_publication": "2026-12-16",
+      "source": "arbeitnow",
+      "url": "https://www.arbeitnow.ch/jobs/companies/entago-ag/senior-consultant-digital-hr-sap-successfactors-zurich-378908"
+    },
+    {
+      "titre": "Professional Fullstack Entwickler - Angular / PHP / UX/UI (80%) (Ref.Nr.: 48599)",
+      "entreprise": "Wavestone Germany AG",
+      "lieu": "Bern",
+      "categorie": "Autre",
+      "competences": [
+        "JavaScript",
+        "TypeScript",
+        "Git",
+        "API"
+      ],
+      "salaire_min": null,
+      "salaire_max": null,
+      "salaire_ref": null,
+      "anomalie": false,
+      "date_publication": "2026-12-16",
+      "source": "arbeitnow",
+      "url": "https://www.arbeitnow.ch/jobs/companies/wavestone-germany-ag/professional-fullstack-entwickler-angular-php-ux-ui-80-refnr-48599-bern-203857"
+    },
+    {
+      "titre": "Senior API & Integration Engineer",
+      "entreprise": "Coopers Group AG",
+      "lieu": "Bern",
+      "categorie": "DevOps / Cloud",
+      "competences": [
+        "Python",
+        "Docker",
+        "Kubernetes",
+        "Kafka",
+        "Git",
+        "Linux",
+        "API"
+      ],
+      "salaire_min": null,
+      "salaire_max": null,
+      "salaire_ref": null,
+      "anomalie": false,
+      "date_publication": "2026-12-16",
+      "source": "arbeitnow",
+      "url": "https://www.arbeitnow.ch/jobs/companies/coopers-group-ag/senior-api-integration-engineer-bern-97090"
+    },
+    {
+      "titre": "Data & ML Engineer – Music Data Infrastructure & Intelligence",
+      "entreprise": "nowon AG",
+      "lieu": "Lucerne",
+      "categorie": "Data Science",
+      "competences": [
+        "Python",
+        "SQL",
+        "R",
+        "Machine Learning"
+      ],
+      "salaire_min": null,
+      "salaire_max": null,
+      "salaire_ref": null,
+      "anomalie": false,
+      "date_publication": "2026-12-16",
+      "source": "arbeitnow",
+      "url": "https://www.arbeitnow.ch/jobs/companies/nowon-ag/data-ml-engineer-music-data-infrastructure-intelligence-lucerne-239336"
+    },
+    {
+      "titre": "Software Project Manager (Warehouse Management)",
+      "entreprise": "SwissPeak Partners GmbH",
+      "lieu": "Zurich, Zürich, Switzerland",
+      "categorie": "Developpement Logiciel",
+      "competences": [],
+      "salaire_min": null,
+      "salaire_max": null,
+      "salaire_ref": null,
+      "anomalie": false,
+      "date_publication": "2026-12-16",
+      "source": "arbeitnow",
+      "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/software-project-manager-warehouse-management-zurich-176459"
+    },
+    {
+      "titre": "Senior IT & Cybersecurity Auditor",
+      "entreprise": "SwissPeak Partners GmbH",
+      "lieu": "Basel, Basel-Stadt, Switzerland",
       "categorie": "Data Science",
       "competences": [
         "Machine Learning"
@@ -3151,20 +3204,15 @@
       "anomalie": false,
       "date_publication": "2026-12-16",
       "source": "arbeitnow",
-      "url": "https://www.arbeitnow.fr/jobs/companies/transperfect/director-strategic-accounts-ai-data-solutions-paris-36979"
+      "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-it-cybersecurity-auditor-basel-134505"
     },
     {
-      "titre": "Platform Engineer",
-      "entreprise": "Lemonway",
-      "lieu": "Paris, Île-de-France, France",
+      "titre": "Senior Platform Engineer",
+      "entreprise": "SwissPeak Partners GmbH",
+      "lieu": "Basel, Basel-Stadt, Switzerland",
       "categorie": "DevOps / Cloud",
       "competences": [
-        "Docker",
         "Kubernetes",
-        "Kafka",
-        "AWS",
-        "Azure",
-        "GCP",
         "Linux"
       ],
       "salaire_min": null,
@@ -3173,339 +3221,218 @@
       "anomalie": false,
       "date_publication": "2026-12-16",
       "source": "arbeitnow",
-      "url": "https://www.arbeitnow.fr/jobs/companies/lemonway/platform-engineer-paris-15508"
+      "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-platform-engineer-basel-39804"
     },
     {
-      "titre": "Senior Engineering Manager - Multichannel Commerce",
-      "entreprise": "mirakllabs",
-      "lieu": "Paris",
-      "categorie": "Autre",
-      "competences": [
-        "SQL",
-        "Java",
-        "Go"
-      ],
-      "salaire_min": null,
-      "salaire_max": null,
-      "salaire_ref": null,
-      "anomalie": false,
-      "date_publication": "2026-12-15",
-      "source": "arbeitnow",
-      "url": "https://www.arbeitnow.fr/jobs/companies/mirakllabs/senior-engineering-manager-multichannel-commerce-paris-256615"
-    },
-    {
-      "titre": "Senior Engineering Manager - Marketplace",
-      "entreprise": "mirakllabs",
-      "lieu": "Bordeaux",
-      "categorie": "Autre",
-      "competences": [
-        "SQL",
-        "Java",
-        "Go"
-      ],
-      "salaire_min": null,
-      "salaire_max": null,
-      "salaire_ref": null,
-      "anomalie": false,
-      "date_publication": "2026-12-15",
-      "source": "arbeitnow",
-      "url": "https://www.arbeitnow.fr/jobs/companies/mirakllabs/senior-engineering-manager-marketplace-bordeaux-202193"
-    },
-    {
-      "titre": "Senior Engineering Manager Java",
-      "entreprise": "mirakllabs",
-      "lieu": "Paris",
-      "categorie": "Autre",
-      "competences": [
-        "SQL",
-        "Java",
-        "Go"
-      ],
-      "salaire_min": null,
-      "salaire_max": null,
-      "salaire_ref": null,
-      "anomalie": false,
-      "date_publication": "2026-12-15",
-      "source": "arbeitnow",
-      "url": "https://www.arbeitnow.fr/jobs/companies/mirakllabs/senior-engineering-manager-java-paris-466189"
-    },
-    {
-      "titre": "Senior Engineering Manager",
-      "entreprise": "mirakllabs",
-      "lieu": "Bordeaux",
-      "categorie": "Autre",
-      "competences": [
-        "SQL",
-        "Java",
-        "Go"
-      ],
-      "salaire_min": null,
-      "salaire_max": null,
-      "salaire_ref": null,
-      "anomalie": false,
-      "date_publication": "2026-12-15",
-      "source": "arbeitnow",
-      "url": "https://www.arbeitnow.fr/jobs/companies/mirakllabs/senior-engineering-manager-bordeaux-250956"
-    },
-    {
-      "titre": "Senior AI Engineer",
-      "entreprise": "mirakllabs",
-      "lieu": "Paris",
+      "titre": "AI Software Architect",
+      "entreprise": "SwissPeak Partners GmbH",
+      "lieu": "Zurich, Zürich, Switzerland",
       "categorie": "Data Science",
       "competences": [
-        "Python",
-        "SQL",
-        "Go",
-        "Docker",
-        "Kubernetes",
-        "AWS",
-        "GCP",
         "Machine Learning"
       ],
       "salaire_min": null,
       "salaire_max": null,
       "salaire_ref": null,
       "anomalie": false,
-      "date_publication": "2026-12-15",
+      "date_publication": "2026-12-16",
       "source": "arbeitnow",
-      "url": "https://www.arbeitnow.fr/jobs/companies/mirakllabs/senior-ai-engineer-paris-189861"
+      "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/ai-software-architect-zurich-264589"
     },
     {
-      "titre": "Principal AI Engineer",
-      "entreprise": "mirakllabs",
-      "lieu": "Paris",
-      "categorie": "DevOps / Cloud",
-      "competences": [
-        "Python",
-        "SQL",
-        "Go",
-        "Docker",
-        "Kubernetes",
-        "AWS",
-        "GCP"
-      ],
-      "salaire_min": null,
-      "salaire_max": null,
-      "salaire_ref": null,
-      "anomalie": false,
-      "date_publication": "2026-12-15",
-      "source": "arbeitnow",
-      "url": "https://www.arbeitnow.fr/jobs/companies/mirakllabs/principal-ai-engineer-paris-37412"
-    },
-    {
-      "titre": "Lead AI engineer - Freelance",
-      "entreprise": "mirakllabs",
-      "lieu": "Paris",
-      "categorie": "DevOps / Cloud",
-      "competences": [
-        "Python",
-        "SQL",
-        "Go",
-        "Docker",
-        "Kubernetes",
-        "AWS",
-        "GCP"
-      ],
-      "salaire_min": null,
-      "salaire_max": null,
-      "salaire_ref": null,
-      "anomalie": false,
-      "date_publication": "2026-12-15",
-      "source": "arbeitnow",
-      "url": "https://www.arbeitnow.fr/jobs/companies/mirakllabs/lead-ai-engineer-freelance-paris-165781"
-    },
-    {
-      "titre": "Lead AI engineer",
-      "entreprise": "mirakllabs",
-      "lieu": "Bordeaux",
-      "categorie": "DevOps / Cloud",
-      "competences": [
-        "Python",
-        "SQL",
-        "Go",
-        "Docker",
-        "Kubernetes",
-        "AWS",
-        "GCP"
-      ],
-      "salaire_min": null,
-      "salaire_max": null,
-      "salaire_ref": null,
-      "anomalie": false,
-      "date_publication": "2026-12-15",
-      "source": "arbeitnow",
-      "url": "https://www.arbeitnow.fr/jobs/companies/mirakllabs/lead-ai-engineer-bordeaux-289954"
-    },
-    {
-      "titre": "Ingénieur d’études en modélisation moléculaire F/H",
-      "entreprise": "Université de Technologie de Compiègne",
-      "lieu": "Compiègne, Hauts-de-France, France",
+      "titre": "Senior Agile Test Engineer",
+      "entreprise": "SwissPeak Partners GmbH",
+      "lieu": "Bern, Berne, Switzerland",
       "categorie": "Autre",
       "competences": [],
       "salaire_min": null,
       "salaire_max": null,
       "salaire_ref": null,
       "anomalie": false,
-      "date_publication": "2026-12-15",
+      "date_publication": "2026-12-16",
       "source": "arbeitnow",
-      "url": "https://www.arbeitnow.fr/jobs/companies/universite-de-technologie-de-compiegne/ingenieur-detudes-en-modelisation-moleculaire-f-h-compiegne-34357"
+      "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-agile-test-engineer-bern-174732"
     },
     {
-      "titre": "Support Engineer - Supply and Material Planning (f/m/d)",
-      "entreprise": "Decathlontechnology",
-      "lieu": "Lille, Upline, Nord",
-      "categorie": "Data Science",
-      "competences": [
-        "Java",
-        "Kafka",
-        "PostgreSQL"
-      ],
-      "salaire_min": null,
-      "salaire_max": null,
-      "salaire_ref": null,
-      "anomalie": false,
-      "date_publication": "2026-12-15",
-      "source": "arbeitnow",
-      "url": "https://www.arbeitnow.fr/jobs/companies/decathlontechnology/support-engineer-supply-and-material-planning-lille-upline-nord-4753"
-    },
-    {
-      "titre": "SAP Integration Engineer [CDI] (f/m/d)",
-      "entreprise": "Decathlontechnology",
-      "lieu": "Lille, Upline, Nord; Paris, Paris",
+      "titre": "Applikationsentwickler SAP BTP (80%)",
+      "entreprise": "Callista Group AG",
+      "lieu": "Zürich, Zürich, Switzerland",
       "categorie": "Autre",
-      "competences": [
-        "Go",
-        "Kafka",
-        "API"
-      ],
+      "competences": [],
       "salaire_min": null,
       "salaire_max": null,
       "salaire_ref": null,
       "anomalie": false,
-      "date_publication": "2026-12-15",
+      "date_publication": "2026-12-16",
       "source": "arbeitnow",
-      "url": "https://www.arbeitnow.fr/jobs/companies/decathlontechnology/sap-integration-engineer-cdi-lille-upline-nord-paris-paris-376117"
+      "url": "https://www.arbeitnow.ch/jobs/companies/callista-group-ag/applikationsentwickler-sap-btp-80-zurich-342602"
     },
     {
-      "titre": "Engineering Manager – Customs & Compliance [Permanent - CDI] (f/m/d) (3551) / France / Decathlon Digital",
-      "entreprise": "Decathlontechnology",
-      "lieu": "Paris, Paris",
-      "categorie": "Data Science",
-      "competences": [
-        "API"
-      ],
-      "salaire_min": null,
-      "salaire_max": null,
-      "salaire_ref": null,
-      "anomalie": false,
-      "date_publication": "2026-12-15",
-      "source": "arbeitnow",
-      "url": "https://www.arbeitnow.fr/jobs/companies/decathlontechnology/engineering-manager-customs-compliance-permanent-cdi-3551-france-decathlon-digital-paris-paris-219571"
-    },
-    {
-      "titre": "Senior Product Engineer - iOS/Swift",
-      "entreprise": "Qonto",
-      "lieu": "Paris, France",
+      "titre": "Senior IT Recruiter (w/m/d) 80-100%",
+      "entreprise": "Callista Group AG",
+      "lieu": "Zug, Zug, Switzerland",
       "categorie": "Autre",
-      "competences": [
-        "Go"
-      ],
+      "competences": [],
       "salaire_min": null,
       "salaire_max": null,
       "salaire_ref": null,
       "anomalie": false,
-      "date_publication": "2026-12-15",
+      "date_publication": "2026-12-16",
       "source": "arbeitnow",
-      "url": "https://www.arbeitnow.fr/jobs/companies/qonto/senior-product-engineer-ios-swift-paris-186042"
+      "url": "https://www.arbeitnow.ch/jobs/companies/callista-group-ag/senior-it-recruiter-80-100-zug-83159"
     },
     {
-      "titre": "Customs AI Integration & Automation Engineer (France)",
-      "entreprise": "Customs Support Group",
-      "lieu": "Remote job",
-      "categorie": "Autre",
+      "titre": "Senior SAP BTP Entwickler / DevOps Engineer (m/w/d) 80% (Ref.Nr.: 48595)",
+      "entreprise": "Wavestone Germany AG",
+      "lieu": "Zürich",
+      "categorie": "DevOps / Cloud",
+      "competences": [],
+      "salaire_min": null,
+      "salaire_max": null,
+      "salaire_ref": null,
+      "anomalie": false,
+      "date_publication": "2026-12-16",
+      "source": "arbeitnow",
+      "url": "https://www.arbeitnow.ch/jobs/companies/wavestone-germany-ag/senior-sap-btp-entwickler-devops-engineer-80-refnr-48595-zurich-52628"
+    },
+    {
+      "titre": "Data Warehouse & BI Developer",
+      "entreprise": "Talmatch GmbH",
+      "lieu": "Zürich",
+      "categorie": "Developpement Logiciel",
       "competences": [
-        "Python",
-        "SQL",
-        "AWS",
+        "Power BI",
         "Azure"
       ],
       "salaire_min": null,
       "salaire_max": null,
       "salaire_ref": null,
       "anomalie": false,
-      "date_publication": "2026-12-15",
+      "date_publication": "2026-12-16",
       "source": "arbeitnow",
-      "url": "https://www.arbeitnow.fr/jobs/companies/customs-support-group/remote-customs-ai-integration-automation-engineer-france-lyon-64556"
+      "url": "https://www.arbeitnow.ch/jobs/companies/talmatch-gmbh/data-warehouse-bi-developer-zurich-26710"
     },
     {
-      "titre": "Senior Software Engineer, Visual Optimization (Backend focused)",
-      "entreprise": "Getyourguide",
-      "lieu": "Zurich",
-      "categorie": "Developpement Logiciel",
-      "competences": [
-        "Java"
-      ],
-      "salaire_min": null,
-      "salaire_max": null,
-      "salaire_ref": null,
-      "anomalie": false,
-      "date_publication": "2026-12-15",
-      "source": "arbeitnow",
-      "url": "https://www.arbeitnow.ch/jobs/companies/getyourguide/senior-software-engineer-visual-optimization-backend-focused-zurich-479038"
-    },
-    {
-      "titre": "Engineering Manager, Partner Tech",
-      "entreprise": "Getyourguide",
-      "lieu": "Zurich",
-      "categorie": "Autre",
-      "competences": [],
-      "salaire_min": null,
-      "salaire_max": null,
-      "salaire_ref": null,
-      "anomalie": false,
-      "date_publication": "2026-12-15",
-      "source": "arbeitnow",
-      "url": "https://www.arbeitnow.ch/jobs/companies/getyourguide/engineering-manager-partner-tech-zurich-328144"
-    },
-    {
-      "titre": "Backup & Recovery Engineer",
-      "entreprise": "SwissPeak Partners GmbH",
-      "lieu": "Basel, Basel-Stadt, Switzerland",
-      "categorie": "Autre",
-      "competences": [],
-      "salaire_min": null,
-      "salaire_max": null,
-      "salaire_ref": null,
-      "anomalie": false,
-      "date_publication": "2026-12-15",
-      "source": "arbeitnow",
-      "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/backup-recovery-engineer-basel-247805"
-    },
-    {
-      "titre": "Process Engineer – Photonic Packaging (m/f/d)",
-      "entreprise": "Swiss Photonic Integration Center (Swiss PIC)",
-      "lieu": "Villigen",
-      "categorie": "Autre",
-      "competences": [
-        "Python"
-      ],
-      "salaire_min": null,
-      "salaire_max": null,
-      "salaire_ref": null,
-      "anomalie": false,
-      "date_publication": "2026-12-15",
-      "source": "arbeitnow",
-      "url": "https://www.arbeitnow.ch/jobs/companies/swiss-photonic-integration-center-swiss-pic/process-engineer-photonic-packaging-villigen-100874"
-    },
-    {
-      "titre": "AI Engineering Internship",
-      "entreprise": "ParetoLabs",
-      "lieu": "Zürich",
+      "titre": "Research Engineer Intern - Swarm Mission Planning",
+      "entreprise": "Harmattan Ai",
+      "lieu": "Lausanne",
       "categorie": "Autre",
       "competences": [
         "Python",
+        "R",
+        "Go"
+      ],
+      "salaire_min": null,
+      "salaire_max": null,
+      "salaire_ref": null,
+      "anomalie": false,
+      "date_publication": "2026-12-16",
+      "source": "arbeitnow",
+      "url": "https://www.arbeitnow.ch/jobs/companies/harmattan-ai/research-engineer-intern-swarm-mission-planning-lausanne-109740"
+    },
+    {
+      "titre": "Research Engineer Intern - ISR Coverage",
+      "entreprise": "Harmattan Ai",
+      "lieu": "Lausanne",
+      "categorie": "Autre",
+      "competences": [
+        "Python",
+        "R",
+        "Go"
+      ],
+      "salaire_min": null,
+      "salaire_max": null,
+      "salaire_ref": null,
+      "anomalie": false,
+      "date_publication": "2026-12-16",
+      "source": "arbeitnow",
+      "url": "https://www.arbeitnow.ch/jobs/companies/harmattan-ai/research-engineer-intern-isr-coverage-lausanne-293303"
+    },
+    {
+      "titre": "Machine Learning Engineer Intern - Computer Vision",
+      "entreprise": "Harmattan Ai",
+      "lieu": "Lausanne",
+      "categorie": "Data Science",
+      "competences": [
+        "R",
+        "Machine Learning"
+      ],
+      "salaire_min": null,
+      "salaire_max": null,
+      "salaire_ref": null,
+      "anomalie": false,
+      "date_publication": "2026-12-16",
+      "source": "arbeitnow",
+      "url": "https://www.arbeitnow.ch/jobs/companies/harmattan-ai/machine-learning-engineer-intern-computer-vision-lausanne-175412"
+    },
+    {
+      "titre": "Senior Machine Learning Engineer",
+      "entreprise": "Finom",
+      "lieu": "Non precise",
+      "categorie": "Data Science",
+      "competences": [
+        "Python",
+        "SQL",
+        "Machine Learning",
+        "API",
+        "FastAPI"
+      ],
+      "salaire_min": null,
+      "salaire_max": null,
+      "salaire_ref": null,
+      "anomalie": false,
+      "date_publication": "2026-12-16",
+      "source": "arbeitnow",
+      "url": "https://www.arbeitnow.nl/jobs/companies/finom/senior-machine-learning-engineer-220832"
+    },
+    {
+      "titre": "Senior iOS Developer",
+      "entreprise": "Finom",
+      "lieu": "Non precise",
+      "categorie": "Developpement Logiciel",
+      "competences": [
+        "Git"
+      ],
+      "salaire_min": null,
+      "salaire_max": null,
+      "salaire_ref": null,
+      "anomalie": false,
+      "date_publication": "2026-12-16",
+      "source": "arbeitnow",
+      "url": "https://www.arbeitnow.nl/jobs/companies/finom/senior-ios-developer-164315"
+    },
+    {
+      "titre": "Software Engineer (Python) — Programmable Networking",
+      "entreprise": "Telnyx",
+      "lieu": "Amsterdam",
+      "categorie": "Developpement Logiciel",
+      "competences": [
+        "Python",
+        "Go",
         "Docker",
+        "AWS",
         "Azure",
+        "GCP",
+        "Linux",
+        "PostgreSQL",
+        "API"
+      ],
+      "salaire_min": null,
+      "salaire_max": null,
+      "salaire_ref": null,
+      "anomalie": false,
+      "date_publication": "2026-12-16",
+      "source": "arbeitnow",
+      "url": "https://www.arbeitnow.nl/jobs/companies/telnyx/software-engineer-python-programmable-networking-amsterdam-295645"
+    },
+    {
+      "titre": "Platform engineer - React",
+      "entreprise": "Centraal Bureau voor de Statistiek",
+      "lieu": "Heerlen, Limburg, Nederland",
+      "categorie": "DevOps / Cloud",
+      "competences": [
+        "TypeScript",
+        "Kubernetes",
         "Git",
         "API"
       ],
@@ -3513,103 +3440,40 @@
       "salaire_max": null,
       "salaire_ref": null,
       "anomalie": false,
-      "date_publication": "2026-12-15",
+      "date_publication": "2026-12-16",
       "source": "arbeitnow",
-      "url": "https://www.arbeitnow.ch/jobs/companies/paretolabs/ai-engineering-internship-zurich-112395"
+      "url": "https://www.arbeitnow.nl/jobs/companies/centraal-bureau-voor-de-statistiek/platform-engineer-react-heerlen-277273"
     },
     {
-      "titre": "AI Software Engineer – Energy Billing",
-      "entreprise": "enshift AG",
-      "lieu": "Baar",
+      "titre": "Web developer intern",
+      "entreprise": "Pluxbox BV",
+      "lieu": "Hilversum",
       "categorie": "Developpement Logiciel",
       "competences": [
-        "Python",
-        "SQL",
-        "TypeScript",
-        "PostgreSQL"
+        "JavaScript",
+        "TypeScript"
       ],
       "salaire_min": null,
       "salaire_max": null,
       "salaire_ref": null,
       "anomalie": false,
-      "date_publication": "2026-12-15",
+      "date_publication": "2026-12-16",
       "source": "arbeitnow",
-      "url": "https://www.arbeitnow.ch/jobs/companies/enshift-ag/ai-software-engineer-energy-billing-baar-376006"
+      "url": "https://www.arbeitnow.nl/jobs/companies/pluxbox-bv/web-developer-intern-hilversum-438175"
     },
     {
-      "titre": "Software Delivery Lead",
-      "entreprise": "CDDS AG",
-      "lieu": "Zürich",
-      "categorie": "Developpement Logiciel",
+      "titre": "Digital /Visual Designer",
+      "entreprise": "Pluxbox BV",
+      "lieu": "Hilversum",
+      "categorie": "Autre",
       "competences": [],
       "salaire_min": null,
       "salaire_max": null,
       "salaire_ref": null,
       "anomalie": false,
-      "date_publication": "2026-12-15",
+      "date_publication": "2026-12-16",
       "source": "arbeitnow",
-      "url": "https://www.arbeitnow.ch/jobs/companies/cdds-ag/software-delivery-lead-zurich-264062"
-    },
-    {
-      "titre": "Fachspezialist Datenmanagement BSA (a)",
-      "entreprise": "two.jobs",
-      "lieu": "Sissach",
-      "categorie": "Data Science",
-      "competences": [
-        "Excel"
-      ],
-      "salaire_min": null,
-      "salaire_max": null,
-      "salaire_ref": null,
-      "anomalie": false,
-      "date_publication": "2026-12-15",
-      "source": "arbeitnow",
-      "url": "https://www.arbeitnow.ch/jobs/companies/twojobs/fachspezialist-datenmanagement-bsa-a-sissach-329820"
-    },
-    {
-      "titre": "Backend Engineer (80-100%), (W/M/D)",
-      "entreprise": "SPOUD AG",
-      "lieu": "Bern",
-      "categorie": "Developpement Logiciel",
-      "competences": [
-        "Python",
-        "Java",
-        "Kubernetes",
-        "Kafka",
-        "AWS",
-        "Azure",
-        "GCP",
-        "API"
-      ],
-      "salaire_min": null,
-      "salaire_max": null,
-      "salaire_ref": null,
-      "anomalie": false,
-      "date_publication": "2026-12-15",
-      "source": "arbeitnow",
-      "url": "https://www.arbeitnow.ch/jobs/companies/spoud-ag/backend-engineer-80-100-bern-301641"
-    },
-    {
-      "titre": "Senior Data Scientist - Agricultural Commodities",
-      "entreprise": "Quberesearchandtechnologies",
-      "lieu": "Geneva",
-      "categorie": "Data Science",
-      "competences": [
-        "Python",
-        "SQL",
-        "Airflow",
-        "Pandas",
-        "NumPy",
-        "Scikit-learn",
-        "AWS"
-      ],
-      "salaire_min": null,
-      "salaire_max": null,
-      "salaire_ref": null,
-      "anomalie": false,
-      "date_publication": "2026-12-15",
-      "source": "arbeitnow",
-      "url": "https://www.arbeitnow.ch/jobs/companies/quberesearchandtechnologies/senior-data-scientist-agricultural-commodities-geneva-286725"
+      "url": "https://www.arbeitnow.nl/jobs/companies/pluxbox-bv/digital-visual-designer-hilversum-121598"
     },
     {
       "titre": "Développeur Back-End Java / Reactive Spring Sénior",
@@ -3795,6 +3659,148 @@
       "date_publication": "2026-12-11",
       "source": "emploidakar",
       "url": "https://www.emploidakar.com/offre-demploi/ingenieur-etude-et-developpement-core-banking-system/"
+    },
+    {
+      "titre": "Développeur Back-End Java / Reactive Spring Sénior",
+      "entreprise": "Non precise",
+      "lieu": "Dakar",
+      "categorie": "Autre",
+      "competences": [
+        "Java"
+      ],
+      "salaire_min": null,
+      "salaire_max": null,
+      "salaire_ref": null,
+      "anomalie": false,
+      "date_publication": "2026-11-18",
+      "source": "senjob",
+      "url": "https://senjob.com/sn/jobseekers/développeur-back-end-java---reactive-spring-sénior_e_164947.html"
+    },
+    {
+      "titre": "Développeur Full Stack débutant (Télétravail) - Concord AI",
+      "entreprise": "Non precise",
+      "lieu": "Dakar",
+      "categorie": "Developpement Logiciel",
+      "competences": [],
+      "salaire_min": null,
+      "salaire_max": null,
+      "salaire_ref": null,
+      "anomalie": false,
+      "date_publication": "2026-11-30",
+      "source": "senjob",
+      "url": "https://senjob.com/sn/jobseekers/développeur-full-stack-débutant--télétravail----concord-ai_e_165134.html"
+    },
+    {
+      "titre": "Directeur des Systèmes d’Information et de l’Organisation",
+      "entreprise": "Non precise",
+      "lieu": "Dakar",
+      "categorie": "Autre",
+      "competences": [],
+      "salaire_min": null,
+      "salaire_max": null,
+      "salaire_ref": null,
+      "anomalie": false,
+      "date_publication": "2026-12-15",
+      "source": "senjob",
+      "url": "https://senjob.com/sn/jobseekers/directeur-des-systèmes-d’information-et-de-l’organisation_e_165389.html"
+    },
+    {
+      "titre": "Développeur Full Stack BMC Helix ITSM – 100 % Télétravail",
+      "entreprise": "Non precise",
+      "lieu": "Dakar",
+      "categorie": "Developpement Logiciel",
+      "competences": [],
+      "salaire_min": null,
+      "salaire_max": null,
+      "salaire_ref": null,
+      "anomalie": false,
+      "date_publication": "2026-12-14",
+      "source": "senjob",
+      "url": "https://senjob.com/sn/jobseekers/développeur-full-stack-bmc-helix-itsm-–-100-%-télétravail_e_165383.html"
+    },
+    {
+      "titre": "Ingénieur Etude et Développement Core Banking System",
+      "entreprise": "Non precise",
+      "lieu": "Dakar",
+      "categorie": "Autre",
+      "competences": [],
+      "salaire_min": null,
+      "salaire_max": null,
+      "salaire_ref": null,
+      "anomalie": false,
+      "date_publication": "2026-12-14",
+      "source": "senjob",
+      "url": "https://senjob.com/sn/jobseekers/ingénieur-etude-et-développement-core-banking-system_e_165373.html"
+    },
+    {
+      "titre": "Ingénieur Déploiement B to B FTTX",
+      "entreprise": "Non precise",
+      "lieu": "Dakar (seneg...",
+      "categorie": "Autre",
+      "competences": [],
+      "salaire_min": null,
+      "salaire_max": null,
+      "salaire_ref": null,
+      "anomalie": false,
+      "date_publication": "2026-12-10",
+      "source": "senjob",
+      "url": "https://senjob.com/sn/jobseekers/ingénieur-déploiement-b-to-b-fttx_e_165304.html"
+    },
+    {
+      "titre": "Chef de Projet Senior & Architecte Infrastructure",
+      "entreprise": "Non precise",
+      "lieu": "Dakar",
+      "categorie": "DevOps / Cloud",
+      "competences": [],
+      "salaire_min": null,
+      "salaire_max": null,
+      "salaire_ref": null,
+      "anomalie": false,
+      "date_publication": "2026-12-02",
+      "source": "senjob",
+      "url": "https://senjob.com/sn/jobseekers/chef-de-projet-senior---architecte-infrastructure_e_165196.html"
+    },
+    {
+      "titre": "Chef de Projet Réseau & Datacenters",
+      "entreprise": "Non precise",
+      "lieu": "Dakar",
+      "categorie": "Autre",
+      "competences": [],
+      "salaire_min": null,
+      "salaire_max": null,
+      "salaire_ref": null,
+      "anomalie": false,
+      "date_publication": "2026-12-02",
+      "source": "senjob",
+      "url": "https://senjob.com/sn/jobseekers/chef-de-projet-réseau---datacenters_e_165195.html"
+    },
+    {
+      "titre": "Chargé(e) des données (Data Officer)",
+      "entreprise": "Non precise",
+      "lieu": "Dakar",
+      "categorie": "Autre",
+      "competences": [],
+      "salaire_min": null,
+      "salaire_max": null,
+      "salaire_ref": null,
+      "anomalie": false,
+      "date_publication": "2026-12-02",
+      "source": "senjob",
+      "url": "https://senjob.com/sn/jobseekers/chargé-e--des-données--data-officer-_e_165189.html"
+    },
+    {
+      "titre": "Agent support – Gestion Base de données",
+      "entreprise": "Non precise",
+      "lieu": "Dakar",
+      "categorie": "Finance / Comptabilite",
+      "competences": [],
+      "salaire_min": null,
+      "salaire_max": null,
+      "salaire_ref": null,
+      "anomalie": false,
+      "date_publication": "2026-12-01",
+      "source": "senjob",
+      "url": "https://senjob.com/sn/jobseekers/agent-support-–-gestion-base-de-données_e_165159.html"
     }
   ]
 }
